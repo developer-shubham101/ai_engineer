@@ -12,7 +12,7 @@ class CrewRequest(BaseModel):
     workflow_type: str = Field(default="debate", description="Workflow type: debate, research, analysis, smart_assistant, smart_travel_planner, prompt_evaluation")
     max_iterations: int = Field(default=3, ge=1, le=10, description="Maximum iterations for the workflow")
     temperature: float = Field(default=0.7, ge=0.0, le=2.0, description="LLM temperature")
-    provider: str = Field(default="local", description="LLM provider")
+    provider: str = Field(default="llamaserver", description="LLM provider")
     conversation_id: Optional[str] = Field(default=None, description="Conversation ID for tracking")
 
 

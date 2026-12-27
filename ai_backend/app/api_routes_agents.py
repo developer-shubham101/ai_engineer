@@ -31,7 +31,7 @@ class AgentQueryRequest(BaseModel):
     tools: List[str] = Field(default_factory=list)
     max_steps: int = 5
     temperature: float = 0.1
-    provider: str = "local"
+    provider: str = "llamaserver"
     orchestrator_type: str = "autogen"   # autogen | custom | mcp | crewai
     conversation_id: Optional[str] = None
     debug: bool = False

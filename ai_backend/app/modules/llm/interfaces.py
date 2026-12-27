@@ -31,7 +31,7 @@ class RAGRequest:
     temperature: float = 0.1  # Temperature controls randomness. Low = accurate and predictable. High = creative and unpredictable.
     category: Optional[str] = None
     debug: bool = False
-    provider: str = "local"
+    provider: str = "llamaserver"
     provider_specific: Optional[Dict[str, Any]] = None
     metadata: Optional[Dict[str, Any]] = None  # not coming from front end
     prompt_template: str = ""

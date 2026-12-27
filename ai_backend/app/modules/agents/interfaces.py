@@ -12,7 +12,7 @@ class AgentRequest(BaseModel):
     tools: List[str] = []  # Tool names to enable (empty = all available)
     max_steps: int = 5
     temperature: float = 0.1
-    provider: str = "local"
+    provider: str = "llamaserver"
     conversation_id: Optional[str] = None
     debug: bool = False
 
