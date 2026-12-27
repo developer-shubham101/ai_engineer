@@ -93,7 +93,7 @@ class Settings:
         self.DEFAULT_MODEL_NAME = "mistral-7b-instruct-v0.2.Q3_K_M.gguf"
         
         # Embedding settings
-        self.EMBEDDING_MODEL_KEY = os.getenv("EMBEDDING_MODEL_KEY", "bge-small-en-v1.5")
+        self.EMBEDDING_MODEL_KEY = os.getenv("EMBEDDING_MODEL_KEY", "bge-base-en-v1.5")
         self.EMBEDDING_MODEL_NAME = EMBEDDING_MODELS[self.EMBEDDING_MODEL_KEY]["name"]
         self.EMBEDDING_MODELS = EMBEDDING_MODELS
         
@@ -103,11 +103,11 @@ class Settings:
         self.DEBUG = os.getenv("DEBUG", "false").lower() == "true"
         
         # LlamaServer settings
-        self.LLAMASERVER_BASE_URL = os.getenv("LLAMASERVER_BASE_URL", "http://192.168.1.13:8080/v1")
+        self.LLAMASERVER_BASE_URL = os.getenv("LLAMASERVER_BASE_URL", "http://192.168.1.10:8080/v1")
         self.LLAMASERVER_MODEL_NAME = os.getenv("LLAMASERVER_MODEL_NAME", "mistral-7b-instruct-v0.2")
         
         # CrewAI settings
-        self.CREW_BASE_URL = os.getenv("CREW_BASE_URL", "http://192.168.1.13:8080")
+        self.CREW_BASE_URL = os.getenv("CREW_BASE_URL", "http://192.168.1.10:8080")
 
 
 # Global settings instance

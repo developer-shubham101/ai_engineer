@@ -1,0 +1,772 @@
+[
+  {
+    "id": 1,
+    "question": "Tell me everything about TADS.",
+    "answer": " Based on the provided context, TDL's wholly-owned subsidiary, Trishul Aerospace & Defence Systems (TADS), focuses on defense systems and complies with stringent ethical and engineering standards. TADS adheres to the UN CCW protocol discussions regarding autonomous lethal weapon systems, ensuring all weapons require human authorization. The company complies with MIL-SPEC standards and passes formal DO-178C certification for software embedded in weapons systems. Safety-critical functions undergo FMECA analysis, and design reviews occur at various stages. Export control compliance is non-negotiable, and international transactions involving TADS products are reviewed by the Legal department under SCOMET provisions.\n\nTADS was incorporated in Gurugram in 1998 with seed capital from Aryan Capital Group. The company's focus shifted to indigenous guided munitions after witnessing the Kargil conflict in 1999. TADS secured its first government contract in 2001 for a ₹ 340 Crore fire control module order from the Indian Army Artillery Directorate. TADS was incorporated as a wholly-owned subsidiary in 2003, and a Pune facility was established. In 2005, Mr. Arjun Mehrotra assumed the Chairmanship, and TDL listed on NSE & BSE, raising ₹ 1,800 Crore. TADS delivered the first indigenous loitering munition system, codename SHAKTI-1, to the Indian Air Force in 2007. The R&D Centre in Bengaluru began energy storage research, and a Singapore liaison office was opened in 2009. TADS' revenue surpassed ₹ 10,000 Crore, and headcount reached 8,500, with Dubai regional office inaugurated in 2011.",
+    "latency_seconds": 197.99,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the provided context, TDL's wholly-owned subsidiary, Trishul Aerospace & Defence Systems (TADS), focuses on defense systems and complies with stringent ethical and engineering standards. TADS adheres to the UN CCW protocol discussions regarding autonomous lethal weapon systems, ensuring all weapons require human authorization. The company complies with MIL-SPEC standards and passes formal DO-178C certification for software embedded in weapons systems. Safety-critical functions undergo FMECA analysis, and design reviews occur at various stages. Export control compliance is non-negotiable, and international transactions involving TADS products are reviewed by the Legal department under SCOMET provisions.\n\nTADS was incorporated in Gurugram in 1998 with seed capital from Aryan Capital Group. The company's focus shifted to indigenous guided munitions after witnessing the Kargil conflict in 1999. TADS secured its first government contract in 2001 for a ₹ 340 Crore fire control module order from the Indian Army Artillery Directorate. TADS was incorporated as a wholly-owned subsidiary in 2003, and a Pune facility was established. In 2005, Mr. Arjun Mehrotra assumed the Chairmanship, and TDL listed on NSE & BSE, raising ₹ 1,800 Crore. TADS delivered the first indigenous loitering munition system, codename SHAKTI-1, to the Indian Air Force in 2007. The R&D Centre in Bengaluru began energy storage research, and a Singapore liaison office was opened in 2009. TADS' revenue surpassed ₹ 10,000 Crore, and headcount reached 8,500, with Dubai regional office inaugurated in 2011.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_5130ea4df190434cbb30c59261f624d2",
+          "text": "Section: EBITDA\n\nIt includes two independent external members: one with a background in defence ethics, and one in biomedical ethics. 15.2 Sector-Specific Ethical Commitments\nDefence & Aerospace (TADS)\nTDL does not develop, supply, or assist in the development of any weapon system that would meet the definition of an autonomous lethal weapon system (LAWS) as defined under CCW protocol discussions at the UN. All weapons systems currently in production and development require human authorisation in the targeting and engagement loop. TDL will not supply weapons or defence technologies to entities or governments subject to UN Security Council arms embargoes, regardless of commercial consideration. Dual-use export control compliance is treated as a non-negotiable; the Legal and Compliance team maintains a standing export control committee that reviews all proposed international transactions involving TADS products.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6150141954421997
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_d52218fcf18a4b599f178e37cf5e1032",
+          "text": "Section: CEO\n\n10.2 Engineering Standards by Division\nTADS — Defence Systems\nAll hardware designs must comply with applicable MIL-SPEC standards as notified by MoD's Quality Assurance Directorate (DGQA). Software embedded in weapons systems must pass formal DO-178C Level B or higher certification. Failure Mode, Effects, and Criticality Analysis (FMECA) is mandatory for all sub-systems with safety-critical functions. Design reviews are structured at PDR (Preliminary Design Review), CDR (Critical Design Review), and PRR (Production Readiness Review) stages. Each gate requires sign-off by the Chief Systems Engineer and a TADS Board nominee. Export control: Any dual-use technology must be reviewed by the Legal department under SCOMET (Special Chemicals, Organisms, Materials, Equipment, and Technologies) provisions before transfer to any foreign entity.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6456632614135742
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_0562a0b999ef400c968dc678ec4918c6",
+          "text": "Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6082999110221863
+        }
+      ],
+      "context": "Document 1: Section: EBITDA\n\nIt includes two independent external members: one with a background in defence ethics, and one in biomedical ethics. 15.2 Sector-Specific Ethical Commitments\nDefence & Aerospace (TADS)\nTDL does not develop, supply, or assist in the development of any weapon system that would meet the definition of an autonomous lethal weapon system (LAWS) as defined under CCW protocol discussions at the UN. All weapons systems currently in production and development require human authorisation in the targeting and engagement loop. TDL will not supply weapons or defence technologies to entities or governments subject to UN Security Council arms embargoes, regardless of commercial consideration. Dual-use export control compliance is treated as a non-negotiable; the Legal and Compliance team maintains a standing export control committee that reviews all proposed international transactions involving TADS products.\n\nDocument 2: Section: CEO\n\n10.2 Engineering Standards by Division\nTADS — Defence Systems\nAll hardware designs must comply with applicable MIL-SPEC standards as notified by MoD's Quality Assurance Directorate (DGQA). Software embedded in weapons systems must pass formal DO-178C Level B or higher certification. Failure Mode, Effects, and Criticality Analysis (FMECA) is mandatory for all sub-systems with safety-critical functions. Design reviews are structured at PDR (Preliminary Design Review), CDR (Critical Design Review), and PRR (Production Readiness Review) stages. Each gate requires sign-off by the Chief Systems Engineer and a TADS Board nominee. Export control: Any dual-use technology must be reviewed by the Legal department under SCOMET (Special Chemicals, Organisms, Materials, Equipment, and Technologies) provisions before transfer to any foreign entity.\n\nDocument 3: Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: EBITDA\n\nIt includes two independent external members: one with a background in defence ethics, and one in biomedical ethics. 15.2 Sector-Specific Ethical Commitments\nDefence & Aerospace (TADS)\nTDL does not develop, supply, or assist in the development of any weapon system that would meet the definition of an autonomous lethal weapon system (LAWS) as defined under CCW protocol discussions at the UN. All weapons systems currently in production and development require human authorisation in the targeting and engagement loop. TDL will not supply weapons or defence technologies to entities or governments subject to UN Security Council arms embargoes, regardless of commercial consideration. Dual-use export control compliance is treated as a non-negotiable; the Legal and Compliance team maintains a standing export control committee that reviews all proposed international transactions involving TADS products.\n\nDocument 2: Section: CEO\n\n10.2 Engineering Standards by Division\nTADS — Defence Systems\nAll hardware designs must comply with applicable MIL-SPEC standards as notified by MoD's Quality Assurance Directorate (DGQA). Software embedded in weapons systems must pass formal DO-178C Level B or higher certification. Failure Mode, Effects, and Criticality Analysis (FMECA) is mandatory for all sub-systems with safety-critical functions. Design reviews are structured at PDR (Preliminary Design Review), CDR (Critical Design Review), and PRR (Production Readiness Review) stages. Each gate requires sign-off by the Chief Systems Engineer and a TADS Board nominee. Export control: Any dual-use technology must be reviewed by the Legal department under SCOMET (Special Chemicals, Organisms, Materials, Equipment, and Technologies) provisions before transfer to any foreign entity.\n\nDocument 3: Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.\n\nQuestion: Tell me everything about tads"
+    }
+  },
+  {
+    "id": 2,
+    "question": "Explain Trishul BioGenesis in detail.",
+    "answer": " Based on the context provided, I cannot directly answer your question as there is no mention of \"Trisha Big\" in the documents. However, I can provide some background information on Trishul Dynamics Ltd. (TDL) and its subsidiaries mentioned in the context.\n\nTrishul Dynamics Ltd. is an Indian defense technology company founded by Dr. Vikram Nair in 1998 with a seed capital of ₹ 120 Crore from Aryan Capital Group. The name \"Trishul\" was chosen to represent the three founding commitments: national security, scientific excellence, and ethical enterprise. Initially, TDL focused on propulsion systems for guided artillery shells. In 2001, TDL received its first government contract worth ₹ 340 Crore for integrated fire control modules from the Indian Army's Artillery Directorate.\n\nUnder the leadership of its current Chairman, Mr. Arjun Mehrotra, TDL has expanded its business into biotechnology, clean energy, and space systems. In 2020, TDL acquired Zenith BioSciences and rebranded it as TBG. In 2021, TDL launched Trishul Orbital Systems (TOS). As of FY2024, TDL's revenue had doubled from ₹ 33,700 Crore to ₹ 68,400 Crore.\n\nThe company is led by a Group Leadership Team, with Mr. Rajesh Subramaniam serving as the Group CFO responsible for finance, treasury, and investor relations. TDL's headquarters are located in Trishul Tower, Gurugram, Haryana, India. The company's CIN (Corporate Identification Number) is L74900HR1998PLC034721, and its stock symbols on the National Stock Exchange and Bombay Stock Exchange are TRISHULDYN and 542189, respectively.\n\nTherefore, I cannot provide specific details about \"Trisha Big\" as it is not mentioned in the context.",
+    "latency_seconds": 261.96,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the context provided, I cannot directly answer your question as there is no mention of \"Trisha Big\" in the documents. However, I can provide some background information on Trishul Dynamics Ltd. (TDL) and its subsidiaries mentioned in the context.\n\nTrishul Dynamics Ltd. is an Indian defense technology company founded by Dr. Vikram Nair in 1998 with a seed capital of ₹ 120 Crore from Aryan Capital Group. The name \"Trishul\" was chosen to represent the three founding commitments: national security, scientific excellence, and ethical enterprise. Initially, TDL focused on propulsion systems for guided artillery shells. In 2001, TDL received its first government contract worth ₹ 340 Crore for integrated fire control modules from the Indian Army's Artillery Directorate.\n\nUnder the leadership of its current Chairman, Mr. Arjun Mehrotra, TDL has expanded its business into biotechnology, clean energy, and space systems. In 2020, TDL acquired Zenith BioSciences and rebranded it as TBG. In 2021, TDL launched Trishul Orbital Systems (TOS). As of FY2024, TDL's revenue had doubled from ₹ 33,700 Crore to ₹ 68,400 Crore.\n\nThe company is led by a Group Leadership Team, with Mr. Rajesh Subramaniam serving as the Group CFO responsible for finance, treasury, and investor relations. TDL's headquarters are located in Trishul Tower, Gurugram, Haryana, India. The company's CIN (Corporate Identification Number) is L74900HR1998PLC034721, and its stock symbols on the National Stock Exchange and Bombay Stock Exchange are TRISHULDYN and 542189, respectively.\n\nTherefore, I cannot provide specific details about \"Trisha Big\" as it is not mentioned in the context.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_615f61ee23ca4a358853ecde12a1d1ac",
+          "text": "Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6240456104278564
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_e68381e2e139416280f3b4b653c60ac8",
+          "text": "Section: CIN\n\nUnder her leadership, TDL acquired Zenith BioSciences (2020, rebranded as TBG), launched Trishul Orbital Systems (2021), and doubled group revenue from ₹ 33,700 Crore to ₹ 68,400 Crore between FY2019 and FY2024. She introduced the TDL 2030 Transformation Roadmap in her first year, a framework that continues to guide capital allocation, talent strategy, and R&D investment across all four subsidiaries. 2.3 Chairman: Mr. Arjun Mehrotra\nFull Name\nMr. Arjun Mehrotra\nTitle\nNon-Executive Chairman, Trishul Dynamics Ltd. Affiliation\nPatriarch & Managing Trustee, Aryan Capital Group\nTenure as Chairman\nSince 2005\nBackground\nIndustrialist; founded Aryan Capital Group in 1982; interests in infrastructure, private equity, and energy\nRole at TDL\nChairs the Board; represents the 49% private consortium stake; strategic counsel on capital and M&A\n2.4 Group Leadership Team (GLT)\nName\nTitle\nResponsibility\nMr. Rajesh Subramaniam\nGroup CFO\nFinance, Treasury, Investor Relations\nDr.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6134998202323914
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3f1039df26024300b9ffea0348c5a751",
+          "text": "Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "Introduction",
+            "chunk_type": "semantic",
+            "chunk_index": 0
+          },
+          "distance": 0.6231102347373962
+        }
+      ],
+      "context": "Document 1: Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.\n\nDocument 2: Section: CIN\n\nUnder her leadership, TDL acquired Zenith BioSciences (2020, rebranded as TBG), launched Trishul Orbital Systems (2021), and doubled group revenue from ₹ 33,700 Crore to ₹ 68,400 Crore between FY2019 and FY2024. She introduced the TDL 2030 Transformation Roadmap in her first year, a framework that continues to guide capital allocation, talent strategy, and R&D investment across all four subsidiaries. 2.3 Chairman: Mr. Arjun Mehrotra\nFull Name\nMr. Arjun Mehrotra\nTitle\nNon-Executive Chairman, Trishul Dynamics Ltd. Affiliation\nPatriarch & Managing Trustee, Aryan Capital Group\nTenure as Chairman\nSince 2005\nBackground\nIndustrialist; founded Aryan Capital Group in 1982; interests in infrastructure, private equity, and energy\nRole at TDL\nChairs the Board; represents the 49% private consortium stake; strategic counsel on capital and M&A\n2.4 Group Leadership Team (GLT)\nName\nTitle\nResponsibility\nMr. Rajesh Subramaniam\nGroup CFO\nFinance, Treasury, Investor Relations\nDr.\n\nDocument 3: Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.\n\nDocument 2: Section: CIN\n\nUnder her leadership, TDL acquired Zenith BioSciences (2020, rebranded as TBG), launched Trishul Orbital Systems (2021), and doubled group revenue from ₹ 33,700 Crore to ₹ 68,400 Crore between FY2019 and FY2024. She introduced the TDL 2030 Transformation Roadmap in her first year, a framework that continues to guide capital allocation, talent strategy, and R&D investment across all four subsidiaries. 2.3 Chairman: Mr. Arjun Mehrotra\nFull Name\nMr. Arjun Mehrotra\nTitle\nNon-Executive Chairman, Trishul Dynamics Ltd. Affiliation\nPatriarch & Managing Trustee, Aryan Capital Group\nTenure as Chairman\nSince 2005\nBackground\nIndustrialist; founded Aryan Capital Group in 1982; interests in infrastructure, private equity, and energy\nRole at TDL\nChairs the Board; represents the 49% private consortium stake; strategic counsel on capital and M&A\n2.4 Group Leadership Team (GLT)\nName\nTitle\nResponsibility\nMr. Rajesh Subramaniam\nGroup CFO\nFinance, Treasury, Investor Relations\nDr.\n\nDocument 3: Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group\n\nQuestion: Explain trisha big Genesis in details"
+    }
+  },
+  {
+    "id": 3,
+    "question": "Describe the complete bench policy.",
+    "answer": " The Bench Policy at TDL applies primarily to employees in the Technology Services department. An employee is considered \"on bench\" when they are not billable to a client engagement or internal project for a continuous period exceeding 10 working days and have been formally logged in TALENTBRIDGE as \"Unallocated\".\n\nThe policy consists of several benches with varying durations and actions. Employees on Green Bench (0-30 days) undergo upskilling via the TDL Academy and provide internal project support. No action is required, and normal payroll continues.\n\nEmployees on Amber Bench (31-60 days) must complete a mandatory project-readiness sprint and submit 2 internal applications per week. HRBP meetings occur, and allocation plans are documented.\n\nEmployees on Red Bench (61-90 days) undergo skill gap assessments and receive redeployment counselling. Performance Improvement Plans (PIPs) may be considered, and Business Heads are notified.\n\nEmployees on Critical Bench (90+ days) are offered voluntary separation options and undergo the retrenchment process, per applicable labour law. Salaries are maintained in full during the Green and Amber Bench periods, while variable pay components may be withheld from the Red Bench onward.\n\nTDL does not practice a 'silent bench'; all bench employees must be formally notified of their status within 5 days of becoming unallocated. Promotions follow a formal cycle, conducted twice annually, with demonstrated performance, assessed competencies, and role availability required. Promotions are not automatic on tenure.",
+    "latency_seconds": 151.48,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The Bench Policy at TDL applies primarily to employees in the Technology Services department. An employee is considered \"on bench\" when they are not billable to a client engagement or internal project for a continuous period exceeding 10 working days and have been formally logged in TALENTBRIDGE as \"Unallocated\".\n\nThe policy consists of several benches with varying durations and actions. Employees on Green Bench (0-30 days) undergo upskilling via the TDL Academy and provide internal project support. No action is required, and normal payroll continues.\n\nEmployees on Amber Bench (31-60 days) must complete a mandatory project-readiness sprint and submit 2 internal applications per week. HRBP meetings occur, and allocation plans are documented.\n\nEmployees on Red Bench (61-90 days) undergo skill gap assessments and receive redeployment counselling. Performance Improvement Plans (PIPs) may be considered, and Business Heads are notified.\n\nEmployees on Critical Bench (90+ days) are offered voluntary separation options and undergo the retrenchment process, per applicable labour law. Salaries are maintained in full during the Green and Amber Bench periods, while variable pay components may be withheld from the Red Bench onward.\n\nTDL does not practice a 'silent bench'; all bench employees must be formally notified of their status within 5 days of becoming unallocated. Promotions follow a formal cycle, conducted twice annually, with demonstrated performance, assessed competencies, and role availability required. Promotions are not automatic on tenure.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_7d70907f27a5481c815f98b23e1e1ce8",
+          "text": "Section: CEO\n\nor sabbatical policy\n5.3 Bench Policy\nCONFIDENTIAL — HR & FINANCE USE ONLY\nThe Bench Policy applies primarily to employees in Technology Services",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.7670295238494873
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_9cd71c4d43414d80b04ea2c1da2d6a20",
+          "text": "Section: CEO\n\nTDL does not practice 'silent bench' — all bench employees must be formally notified of their status within 5 days of becoming unallocated. 5.4 Promotion Policy\n5.4.1 Promotion Cycles\nTDL conducts two formal promotion cycles annually: April (primary) and October (supplementary, for exceptional performers only). Promotions are not automatic on tenure; they require demonstrated performance, assessed competencies, and role availability. 5.4.2 Eligibility Criteria\nGrade Band\nMin.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6745701432228088
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_88a6e4c337b74262824f9bf2a3c9c0e2",
+          "text": "Section: CEO\n\n5.3.1 Definition\nAn employee is considered 'on bench' when they are not billable to a client engagement or internal project for a continuous period exceeding 10 working days, and have been formally logged in TALENTBRIDGE as 'Unallocated'. 5.3.2 Bench Tiers & Manager Actions\nBench Duration\nTier\nEmployee Obligation\nHR/Manager Action\n0–30 days\nGreen Bench\nUpskilling via TDL Academy; internal project support\nNo action; normal payroll\n31–60 days\nAmber Bench\nMandatory project-readiness sprint; 2 internal applications per week\nHRBP meeting; allocation plan documented\n61–90 days\nRed Bench\nSkill gap assessment; redeployment counselling\nPIP consideration; Business Head notification\n90+ days\nCritical Bench\nVoluntary separation options discussed\nRetrenchment process initiated per applicable labour law\nSalary is maintained in full during Green and Amber Bench. Variable pay components may be withheld from 61 days onward.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6975877285003662
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\nor sabbatical policy\n5.3 Bench Policy\nCONFIDENTIAL — HR & FINANCE USE ONLY\nThe Bench Policy applies primarily to employees in Technology Services\n\nDocument 2: Section: CEO\n\nTDL does not practice 'silent bench' — all bench employees must be formally notified of their status within 5 days of becoming unallocated. 5.4 Promotion Policy\n5.4.1 Promotion Cycles\nTDL conducts two formal promotion cycles annually: April (primary) and October (supplementary, for exceptional performers only). Promotions are not automatic on tenure; they require demonstrated performance, assessed competencies, and role availability. 5.4.2 Eligibility Criteria\nGrade Band\nMin.\n\nDocument 3: Section: CEO\n\n5.3.1 Definition\nAn employee is considered 'on bench' when they are not billable to a client engagement or internal project for a continuous period exceeding 10 working days, and have been formally logged in TALENTBRIDGE as 'Unallocated'. 5.3.2 Bench Tiers & Manager Actions\nBench Duration\nTier\nEmployee Obligation\nHR/Manager Action\n0–30 days\nGreen Bench\nUpskilling via TDL Academy; internal project support\nNo action; normal payroll\n31–60 days\nAmber Bench\nMandatory project-readiness sprint; 2 internal applications per week\nHRBP meeting; allocation plan documented\n61–90 days\nRed Bench\nSkill gap assessment; redeployment counselling\nPIP consideration; Business Head notification\n90+ days\nCritical Bench\nVoluntary separation options discussed\nRetrenchment process initiated per applicable labour law\nSalary is maintained in full during Green and Amber Bench. Variable pay components may be withheld from 61 days onward.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\nor sabbatical policy\n5.3 Bench Policy\nCONFIDENTIAL — HR & FINANCE USE ONLY\nThe Bench Policy applies primarily to employees in Technology Services\n\nDocument 2: Section: CEO\n\nTDL does not practice 'silent bench' — all bench employees must be formally notified of their status within 5 days of becoming unallocated. 5.4 Promotion Policy\n5.4.1 Promotion Cycles\nTDL conducts two formal promotion cycles annually: April (primary) and October (supplementary, for exceptional performers only). Promotions are not automatic on tenure; they require demonstrated performance, assessed competencies, and role availability. 5.4.2 Eligibility Criteria\nGrade Band\nMin.\n\nDocument 3: Section: CEO\n\n5.3.1 Definition\nAn employee is considered 'on bench' when they are not billable to a client engagement or internal project for a continuous period exceeding 10 working days, and have been formally logged in TALENTBRIDGE as 'Unallocated'. 5.3.2 Bench Tiers & Manager Actions\nBench Duration\nTier\nEmployee Obligation\nHR/Manager Action\n0–30 days\nGreen Bench\nUpskilling via TDL Academy; internal project support\nNo action; normal payroll\n31–60 days\nAmber Bench\nMandatory project-readiness sprint; 2 internal applications per week\nHRBP meeting; allocation plan documented\n61–90 days\nRed Bench\nSkill gap assessment; redeployment counselling\nPIP consideration; Business Head notification\n90+ days\nCritical Bench\nVoluntary separation options discussed\nRetrenchment process initiated per applicable labour law\nSalary is maintained in full during Green and Amber Bench. Variable pay components may be withheld from 61 days onward.\n\nQuestion: Describe the complete bench policy"
+    }
+  },
+  {
+    "id": 4,
+    "question": "Summarize all AI governance policies.",
+    "answer": " Based on the provided context from Documents 1, 2, and 3, the following are the key AI governance policies at TDL:\n\n1. Human Oversight: AI systems deployed by TDL shall not make fully autonomous decisions affecting human life, physical integrity, or legal rights. Human review and override capability is mandatory.\n2. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs.\n3. Fairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are maintained and reviewed annually by the Group CTO.\n4. Data Minimization: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function.\n5. Accountability: Every AI system in production has a named System Owner accountable for its performance, safety, and compliance.\n6. Third-party AI tools: All third-party AI tools (including LLMs, ML APIs) used by employees must be approved by IT Security before use. Data entered into unapproved AI tools may constitute a data breach.\n7. Incident Reporting: Any AI system behaviour causing harm or operating unexpectedly must be reported to the AI Ethics Board within 24 hours.\n8. Prohibited AI Uses: Facial recognition or biometric surveillance of employees, customers, or the public for non-security-critical applications without express consent, generating or amplifying disinformation, propaganda, or synthetic media (deepfakes) in any context, and automated profiling of individuals for purposes of political targeting, social scoring, or ideological classification are prohibited across all TDL entities.\n\nThese policies cover the responsible development, deployment, and governance of all AI systems across TDL's business functions.",
+    "latency_seconds": 132.55,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the provided context from Documents 1, 2, and 3, the following are the key AI governance policies at TDL:\n\n1. Human Oversight: AI systems deployed by TDL shall not make fully autonomous decisions affecting human life, physical integrity, or legal rights. Human review and override capability is mandatory.\n2. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs.\n3. Fairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are maintained and reviewed annually by the Group CTO.\n4. Data Minimization: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function.\n5. Accountability: Every AI system in production has a named System Owner accountable for its performance, safety, and compliance.\n6. Third-party AI tools: All third-party AI tools (including LLMs, ML APIs) used by employees must be approved by IT Security before use. Data entered into unapproved AI tools may constitute a data breach.\n7. Incident Reporting: Any AI system behaviour causing harm or operating unexpectedly must be reported to the AI Ethics Board within 24 hours.\n8. Prohibited AI Uses: Facial recognition or biometric surveillance of employees, customers, or the public for non-security-critical applications without express consent, generating or amplifying disinformation, propaganda, or synthetic media (deepfakes) in any context, and automated profiling of individuals for purposes of political targeting, social scoring, or ideological classification are prohibited across all TDL entities.\n\nThese policies cover the responsible development, deployment, and governance of all AI systems across TDL's business functions.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_b72fc97c313248dbb8403e92e1c86c2f",
+          "text": "Section: EBITDA\n\n15.3.3 AI Governance Structure\nAI Ethics Board\nSub-committee of TDL Ethics Board; reviews AI incidents, sets policy, approves high-risk deployments; meets bi-monthly\nSystem Owner\nSenior employee accountable for each AI system in production; named in the AI System Registry\nAI System Registry\nMaintained by Group CTO; lists all production AI systems, their risk classification, training data sources, and audit history\nThird-Party AI Tools\nAll third-party AI tools (including LLMs, ML APIs) used by employees must be approved by IT Security before use; data entered into unapproved AI tools may constitute a data breach\nIncident Reporting\nAny AI system behaviour that causes harm or operates unexpectedly must be reported to the AI Ethics Board within 24 hours; AI incidents are included in the annual sustainability report\n15.3.4 Employee AI Usage Guidelines\nTDL encourages thoughtful and productive use of AI tools to enhance productivity.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6982096433639526
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_49cffe2f905944e18118b761a0d010da",
+          "text": "Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6789782047271729
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_e1c0671d0313425699e77433566ec9e9",
+          "text": "Section: EBITDA\n\nFairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are maintained by the Group CTO and reviewed annually. Data Minimisation: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function. Accountability: Every AI system in production must have a named System Owner (a senior employee) accountable for its performance, safety, and compliance. 15.3.2 Prohibited AI Uses\nThe following applications of AI are expressly prohibited across all TDL entities:\nFacial recognition or biometric surveillance of employees, customers, or the public for non-security-critical applications without express consent. Generating or amplifying disinformation, propaganda, or synthetic media (deepfakes) in any context. Automated profiling of individuals for purposes of political targeting, social scoring, or ideological classification.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6556587219238281
+        }
+      ],
+      "context": "Document 1: Section: EBITDA\n\n15.3.3 AI Governance Structure\nAI Ethics Board\nSub-committee of TDL Ethics Board; reviews AI incidents, sets policy, approves high-risk deployments; meets bi-monthly\nSystem Owner\nSenior employee accountable for each AI system in production; named in the AI System Registry\nAI System Registry\nMaintained by Group CTO; lists all production AI systems, their risk classification, training data sources, and audit history\nThird-Party AI Tools\nAll third-party AI tools (including LLMs, ML APIs) used by employees must be approved by IT Security before use; data entered into unapproved AI tools may constitute a data breach\nIncident Reporting\nAny AI system behaviour that causes harm or operates unexpectedly must be reported to the AI Ethics Board within 24 hours; AI incidents are included in the annual sustainability report\n15.3.4 Employee AI Usage Guidelines\nTDL encourages thoughtful and productive use of AI tools to enhance productivity.\n\nDocument 2: Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.\n\nDocument 3: Section: EBITDA\n\nFairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are maintained by the Group CTO and reviewed annually. Data Minimisation: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function. Accountability: Every AI system in production must have a named System Owner (a senior employee) accountable for its performance, safety, and compliance. 15.3.2 Prohibited AI Uses\nThe following applications of AI are expressly prohibited across all TDL entities:\nFacial recognition or biometric surveillance of employees, customers, or the public for non-security-critical applications without express consent. Generating or amplifying disinformation, propaganda, or synthetic media (deepfakes) in any context. Automated profiling of individuals for purposes of political targeting, social scoring, or ideological classification.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: EBITDA\n\n15.3.3 AI Governance Structure\nAI Ethics Board\nSub-committee of TDL Ethics Board; reviews AI incidents, sets policy, approves high-risk deployments; meets bi-monthly\nSystem Owner\nSenior employee accountable for each AI system in production; named in the AI System Registry\nAI System Registry\nMaintained by Group CTO; lists all production AI systems, their risk classification, training data sources, and audit history\nThird-Party AI Tools\nAll third-party AI tools (including LLMs, ML APIs) used by employees must be approved by IT Security before use; data entered into unapproved AI tools may constitute a data breach\nIncident Reporting\nAny AI system behaviour that causes harm or operates unexpectedly must be reported to the AI Ethics Board within 24 hours; AI incidents are included in the annual sustainability report\n15.3.4 Employee AI Usage Guidelines\nTDL encourages thoughtful and productive use of AI tools to enhance productivity.\n\nDocument 2: Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.\n\nDocument 3: Section: EBITDA\n\nFairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are maintained by the Group CTO and reviewed annually. Data Minimisation: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function. Accountability: Every AI system in production must have a named System Owner (a senior employee) accountable for its performance, safety, and compliance. 15.3.2 Prohibited AI Uses\nThe following applications of AI are expressly prohibited across all TDL entities:\nFacial recognition or biometric surveillance of employees, customers, or the public for non-security-critical applications without express consent. Generating or amplifying disinformation, propaganda, or synthetic media (deepfakes) in any context. Automated profiling of individuals for purposes of political targeting, social scoring, or ideological classification.\n\nQuestion: Summarize all AI governance policies"
+    }
+  },
+  {
+    "id": 5,
+    "question": "Explain all employee leave policies.",
+    "answer": " Based on the provided context, the following are the employee leave policies:\n\n1. Annual / Privilege Leave (PL): Employees are entitled to 18 days of annual leave per year, which accrues at 1.5 days per month. The maximum carry-forward limit is 30 days, and up to 10 days can be encashed per year.\n\n2. Casual Leave (CL): Employees receive 8 days of casual leave per year, which is not carry-forwardable, not encashable, and cannot be clubbed with PL.\n\n3. Sick Leave (SL): Employees are entitled to 10 days of sick leave per year. A medical certificate is required for absences exceeding two consecutive days, and the leave can be carried forward up to 30 days.\n\nThere is no information in the context about a Maternity Leave Policy aside from what is mentioned in Document 3 under the heading \"Maternity Leave (ML)\" which states that the entitlement is as per the Maternity Benefit Act.\n\nHowever, there is no mention of other types of leave such as Bereavement Leave, Paid Parental Leave, etc. in the context. If those policies exist, they would need to be referenced from other sources or documents.",
+    "latency_seconds": 157.73,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the provided context, the following are the employee leave policies:\n\n1. Annual / Privilege Leave (PL): Employees are entitled to 18 days of annual leave per year, which accrues at 1.5 days per month. The maximum carry-forward limit is 30 days, and up to 10 days can be encashed per year.\n\n2. Casual Leave (CL): Employees receive 8 days of casual leave per year, which is not carry-forwardable, not encashable, and cannot be clubbed with PL.\n\n3. Sick Leave (SL): Employees are entitled to 10 days of sick leave per year. A medical certificate is required for absences exceeding two consecutive days, and the leave can be carried forward up to 30 days.\n\nThere is no information in the context about a Maternity Leave Policy aside from what is mentioned in Document 3 under the heading \"Maternity Leave (ML)\" which states that the entitlement is as per the Maternity Benefit Act.\n\nHowever, there is no mention of other types of leave such as Bereavement Leave, Paid Parental Leave, etc. in the context. If those policies exist, they would need to be referenced from other sources or documents.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_8218050f63a14c7bbdd7cc5d9922b578",
+          "text": "Section: CEO\n\n5.6.3 Absconding Policy\nAn employee who fails to report for duty for 5 consecutive working days without approved leave or communication shall be treated as having abandoned service. A registered letter is sent to the last known address. If no response within 10 days, employment is terminated with cause. No relieving letter is issued in such cases, and F&F is settled after deducting notice-period shortfall.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6725807189941406
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_bb2cfa48961f4b788a6e8ca403031f75",
+          "text": "Section: CEO\n\n5.5 Termination Policy\nCONFIDENTIAL — HR LEADERSHIP & LEGAL ONLY\n5.5.1 Grounds for Termination\nAn employee's service may be terminated by the Company on any of the following grounds:\nPerformance Termination: Failure to meet a documented Performance Improvement Plan (PIP) within the stipulated timeline. Disciplinary Termination (With Cause): Substantiated misconduct including but not limited to: fraud, theft, bribery, gross insubordination, sexual harassment (as per POSH Act, 2013), data theft, and breach of classified information protocols. Redundancy / Organisational Restructuring: Role elimination as a result of restructuring; subject to applicable retrenchment compensation under the Industrial Disputes Act, 1947. Medical Incapacity: Inability to perform essential functions of the role after exhausting all reasonable accommodation provisions. 5.5.2 Termination Process (Performance-Based)\nVerbal warning documented in HRMS following first sustained underperformance.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6889387369155884
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_ce5c1671d7ce4aa69f1f26a808a4bde5",
+          "text": "Section: CEO\n\n5.7 Leave Policy\nLeave Type\nEntitlement\nKey Conditions\nAnnual / Privilege Leave (PL)\n18 days / year\nAccrued at 1.5 days/month; max carry-forward 30 days; encashment allowed up to 10 days/year\nCasual Leave (CL)\n8 days / year\nNot carry-forwardable; not encashable; cannot be clubbed with PL\nSick Leave (SL)\n10 days / year\nMedical certificate required for absences > 2 consecutive days; carry-forward up to 30 days\nMaternity Leave (ML)\n26 weeks\nAs per Maternity Benefit Act",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6886518001556396
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\n5.6.3 Absconding Policy\nAn employee who fails to report for duty for 5 consecutive working days without approved leave or communication shall be treated as having abandoned service. A registered letter is sent to the last known address. If no response within 10 days, employment is terminated with cause. No relieving letter is issued in such cases, and F&F is settled after deducting notice-period shortfall.\n\nDocument 2: Section: CEO\n\n5.5 Termination Policy\nCONFIDENTIAL — HR LEADERSHIP & LEGAL ONLY\n5.5.1 Grounds for Termination\nAn employee's service may be terminated by the Company on any of the following grounds:\nPerformance Termination: Failure to meet a documented Performance Improvement Plan (PIP) within the stipulated timeline. Disciplinary Termination (With Cause): Substantiated misconduct including but not limited to: fraud, theft, bribery, gross insubordination, sexual harassment (as per POSH Act, 2013), data theft, and breach of classified information protocols. Redundancy / Organisational Restructuring: Role elimination as a result of restructuring; subject to applicable retrenchment compensation under the Industrial Disputes Act, 1947. Medical Incapacity: Inability to perform essential functions of the role after exhausting all reasonable accommodation provisions. 5.5.2 Termination Process (Performance-Based)\nVerbal warning documented in HRMS following first sustained underperformance.\n\nDocument 3: Section: CEO\n\n5.7 Leave Policy\nLeave Type\nEntitlement\nKey Conditions\nAnnual / Privilege Leave (PL)\n18 days / year\nAccrued at 1.5 days/month; max carry-forward 30 days; encashment allowed up to 10 days/year\nCasual Leave (CL)\n8 days / year\nNot carry-forwardable; not encashable; cannot be clubbed with PL\nSick Leave (SL)\n10 days / year\nMedical certificate required for absences > 2 consecutive days; carry-forward up to 30 days\nMaternity Leave (ML)\n26 weeks\nAs per Maternity Benefit Act",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\n5.6.3 Absconding Policy\nAn employee who fails to report for duty for 5 consecutive working days without approved leave or communication shall be treated as having abandoned service. A registered letter is sent to the last known address. If no response within 10 days, employment is terminated with cause. No relieving letter is issued in such cases, and F&F is settled after deducting notice-period shortfall.\n\nDocument 2: Section: CEO\n\n5.5 Termination Policy\nCONFIDENTIAL — HR LEADERSHIP & LEGAL ONLY\n5.5.1 Grounds for Termination\nAn employee's service may be terminated by the Company on any of the following grounds:\nPerformance Termination: Failure to meet a documented Performance Improvement Plan (PIP) within the stipulated timeline. Disciplinary Termination (With Cause): Substantiated misconduct including but not limited to: fraud, theft, bribery, gross insubordination, sexual harassment (as per POSH Act, 2013), data theft, and breach of classified information protocols. Redundancy / Organisational Restructuring: Role elimination as a result of restructuring; subject to applicable retrenchment compensation under the Industrial Disputes Act, 1947. Medical Incapacity: Inability to perform essential functions of the role after exhausting all reasonable accommodation provisions. 5.5.2 Termination Process (Performance-Based)\nVerbal warning documented in HRMS following first sustained underperformance.\n\nDocument 3: Section: CEO\n\n5.7 Leave Policy\nLeave Type\nEntitlement\nKey Conditions\nAnnual / Privilege Leave (PL)\n18 days / year\nAccrued at 1.5 days/month; max carry-forward 30 days; encashment allowed up to 10 days/year\nCasual Leave (CL)\n8 days / year\nNot carry-forwardable; not encashable; cannot be clubbed with PL\nSick Leave (SL)\n10 days / year\nMedical certificate required for absences > 2 consecutive days; carry-forward up to 30 days\nMaternity Leave (ML)\n26 weeks\nAs per Maternity Benefit Act\n\nQuestion: Explain all employee leave policies"
+    }
+  },
+  {
+    "id": 6,
+    "question": "Describe the complete company history.",
+    "answer": " Based on the context provided, the company, Trishul Dynamics Ltd., was founded in the aftermath of the Kargil conflict of 1999, when it became clear that India's armed forces were overly reliant on imported weapons systems and foreign maintenance contracts. Dr. Vikram Nair had previously identified this vulnerability. The company's history is not detailed further in the context, but it can be inferred that Trishul Dynamics Ltd. was established to address this issue and potentially reduce dependence on foreign technology in the defense sector.\n\nThe company operates in several industries including Defense, Biotechnology, Clean Energy, and Space Systems. Its legal name is Trishul Dynamics Ltd., and it operates under the trade name/brand TDL Group. Trishul Dynamics Ltd. is headquartered at Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India. The company's registration number is CIN: L74900HR1998PLC034721, and its securities can be traded on the NSE under the ticker TRISHULDYN and on the BSE under 542189.\n\nThe context does not provide enough information to give a comprehensive history of the company, including its formation, growth, key milestones, or major achievements. However, it does show that the company was established with a focus on reducing dependence on foreign technology in the defense sector and operates in various industries.",
+    "latency_seconds": 193.7,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the context provided, the company, Trishul Dynamics Ltd., was founded in the aftermath of the Kargil conflict of 1999, when it became clear that India's armed forces were overly reliant on imported weapons systems and foreign maintenance contracts. Dr. Vikram Nair had previously identified this vulnerability. The company's history is not detailed further in the context, but it can be inferred that Trishul Dynamics Ltd. was established to address this issue and potentially reduce dependence on foreign technology in the defense sector.\n\nThe company operates in several industries including Defense, Biotechnology, Clean Energy, and Space Systems. Its legal name is Trishul Dynamics Ltd., and it operates under the trade name/brand TDL Group. Trishul Dynamics Ltd. is headquartered at Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India. The company's registration number is CIN: L74900HR1998PLC034721, and its securities can be traded on the NSE under the ticker TRISHULDYN and on the BSE under 542189.\n\nThe context does not provide enough information to give a comprehensive history of the company, including its formation, growth, key milestones, or major achievements. However, it does show that the company was established with a focus on reducing dependence on foreign technology in the defense sector and operates in various industries.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_bd2952e572694df984e69a4eca9b350f",
+          "text": "Section: CIN\n\nPreethi Anand\nGroup CTO\nTechnology Strategy, R&D Oversight, IP Portfolio\nMr. Karan Oberoi\nGroup CHRO\nHuman Resources, Talent, Culture & OD\nMs. Shruti Malhotra\nGroup CLO\nLegal, Compliance, Regulatory & Governance\nBrig. (Retd.) Suresh Tripathi\nCEO, TADS\nDefence & Aerospace Subsidiary\nDr. Meena Krishnamurthy\nCEO, TBG\nBioGenesis Subsidiary\nMr. Tarun Goyal\nCEO, TCH\nClean Horizons Subsidiary\nDr. Ananya Iyer\nCEO, TOS\nOrbital Systems Subsidiary\nMr. Vikash Panda\nGroup CIO\nIT Infrastructure, Cybersecurity, Digital Transformation\nMs. Namrata Chopra\nGroup CMO\nBrand, Communications & External Affairs\n\\newpage\nSECTION 3 — COMPANY HISTORY & TIMELINE\n3.1 Founding Narrative\nIn the aftermath of the Kargil conflict of 1999, the Indian defence establishment confronted a painful truth: the nation's armed forces remained dangerously dependent on imported weapons systems and foreign maintenance contracts. Dr. Vikram Nair had already foreseen this vulnerability.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.636288583278656
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_118ceff7f71c4fce90ec2c258e639956",
+          "text": "Section: CEO\n\nappraisal history",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.708790123462677
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3f1039df26024300b9ffea0348c5a751",
+          "text": "Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "Introduction",
+            "chunk_type": "semantic",
+            "chunk_index": 0
+          },
+          "distance": 0.6610214710235596
+        }
+      ],
+      "context": "Document 1: Section: CIN\n\nPreethi Anand\nGroup CTO\nTechnology Strategy, R&D Oversight, IP Portfolio\nMr. Karan Oberoi\nGroup CHRO\nHuman Resources, Talent, Culture & OD\nMs. Shruti Malhotra\nGroup CLO\nLegal, Compliance, Regulatory & Governance\nBrig. (Retd.) Suresh Tripathi\nCEO, TADS\nDefence & Aerospace Subsidiary\nDr. Meena Krishnamurthy\nCEO, TBG\nBioGenesis Subsidiary\nMr. Tarun Goyal\nCEO, TCH\nClean Horizons Subsidiary\nDr. Ananya Iyer\nCEO, TOS\nOrbital Systems Subsidiary\nMr. Vikash Panda\nGroup CIO\nIT Infrastructure, Cybersecurity, Digital Transformation\nMs. Namrata Chopra\nGroup CMO\nBrand, Communications & External Affairs\n\\newpage\nSECTION 3 — COMPANY HISTORY & TIMELINE\n3.1 Founding Narrative\nIn the aftermath of the Kargil conflict of 1999, the Indian defence establishment confronted a painful truth: the nation's armed forces remained dangerously dependent on imported weapons systems and foreign maintenance contracts. Dr. Vikram Nair had already foreseen this vulnerability.\n\nDocument 2: Section: CEO\n\nappraisal history\n\nDocument 3: Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CIN\n\nPreethi Anand\nGroup CTO\nTechnology Strategy, R&D Oversight, IP Portfolio\nMr. Karan Oberoi\nGroup CHRO\nHuman Resources, Talent, Culture & OD\nMs. Shruti Malhotra\nGroup CLO\nLegal, Compliance, Regulatory & Governance\nBrig. (Retd.) Suresh Tripathi\nCEO, TADS\nDefence & Aerospace Subsidiary\nDr. Meena Krishnamurthy\nCEO, TBG\nBioGenesis Subsidiary\nMr. Tarun Goyal\nCEO, TCH\nClean Horizons Subsidiary\nDr. Ananya Iyer\nCEO, TOS\nOrbital Systems Subsidiary\nMr. Vikash Panda\nGroup CIO\nIT Infrastructure, Cybersecurity, Digital Transformation\nMs. Namrata Chopra\nGroup CMO\nBrand, Communications & External Affairs\n\\newpage\nSECTION 3 — COMPANY HISTORY & TIMELINE\n3.1 Founding Narrative\nIn the aftermath of the Kargil conflict of 1999, the Indian defence establishment confronted a painful truth: the nation's armed forces remained dangerously dependent on imported weapons systems and foreign maintenance contracts. Dr. Vikram Nair had already foreseen this vulnerability.\n\nDocument 2: Section: CEO\n\nappraisal history\n\nDocument 3: Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group\n\nQuestion: Describe the complete company history"
+    }
+  },
+  {
+    "id": 7,
+    "question": "Explain the product portfolio across all subsidiaries.",
+    "answer": " The product portfolio of Trishul's subsidiaries includes the following:\n\n1. Trishul Aerospace & Defence Systems (TADS): Advanced Weapons, Missile Systems, and Unmanned Aerial Vehicles (UAVs). They specialize in Advanced Weapons and Missile Systems, as well as UAVs. The document mentions the SAMUDRA-T Torpedo System, which falls under this subsidiary.\n\n2. Trishul BioGenesis Pvt. Ltd. (TBG): Gene Editing, Synthetic Biology, and Pharmaceuticals. TBG is focused on Gene Editing, Synthetic Biology, and Pharmaceuticals. The product portfolio includes the commercially licensed GENOVA Platform (v3.2) for proprietary CRISPR variant research, which is licensed to 14 global pharmaceutical partners for oncology and rare disease research. Additionally, there is the Phase II Clinical Trial of GENOVA-3 (DMD therapy) for gene replacement therapy for Duchenne Muscular Dystrophy. The CRISPR-Agri Suite is also a commercial product in the Agriculture sector.\n\n3. Trishul Clean Horizons Ltd. (TCH): Renewable Energy, Green Hydrogen, and Climate Tech. TCH is responsible for Renewable Energy, Green Hydrogen, and Climate Tech initiatives. The document states that TCH does not source polysilicon from suppliers implicated in forced labour practices, adhering to the Responsible Sourcing Policy.\n\n4. Trishul Orbital Systems Ltd.: Not specified in the provided context.\n\nThe document does not mention any specific products or platforms for Trishul Orbital Systems Ltd.",
+    "latency_seconds": 207.68,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The product portfolio of Trishul's subsidiaries includes the following:\n\n1. Trishul Aerospace & Defence Systems (TADS): Advanced Weapons, Missile Systems, and Unmanned Aerial Vehicles (UAVs). They specialize in Advanced Weapons and Missile Systems, as well as UAVs. The document mentions the SAMUDRA-T Torpedo System, which falls under this subsidiary.\n\n2. Trishul BioGenesis Pvt. Ltd. (TBG): Gene Editing, Synthetic Biology, and Pharmaceuticals. TBG is focused on Gene Editing, Synthetic Biology, and Pharmaceuticals. The product portfolio includes the commercially licensed GENOVA Platform (v3.2) for proprietary CRISPR variant research, which is licensed to 14 global pharmaceutical partners for oncology and rare disease research. Additionally, there is the Phase II Clinical Trial of GENOVA-3 (DMD therapy) for gene replacement therapy for Duchenne Muscular Dystrophy. The CRISPR-Agri Suite is also a commercial product in the Agriculture sector.\n\n3. Trishul Clean Horizons Ltd. (TCH): Renewable Energy, Green Hydrogen, and Climate Tech. TCH is responsible for Renewable Energy, Green Hydrogen, and Climate Tech initiatives. The document states that TCH does not source polysilicon from suppliers implicated in forced labour practices, adhering to the Responsible Sourcing Policy.\n\n4. Trishul Orbital Systems Ltd.: Not specified in the provided context.\n\nThe document does not mention any specific products or platforms for Trishul Orbital Systems Ltd.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a7665635486c4593bbf8f65ff373364f",
+          "text": "Section: EBITDA\n\nand intelligence platform; AI-assisted threat assessment; tested in tri-service exercises\nSAMUDRA-T Torpedo System\nNaval Systems\nWire-guided heavyweight torpedo; active/passive acoustic homing; 50 km range; naval variant of AGNI propulsion\n14.2 TBG — Biotechnology Product & Platform Portfolio\nProduct / Platform\nStage\nDescription\nGENOVA Platform (v3.2)\nCommercially licensed\nProprietary CRISPR variant with enhanced specificity; licensed to 14 global pharmaceutical partners for oncology and rare disease research\nGENOVA-3 (DMD therapy)\nPhase II Clinical Trial\nGene replacement therapy for Duchenne Muscular Dystrophy; positive Phase I safety data; CDSCO IND clearance secured\nCRISPR-Agri Suite\nCommercial (Agriculture)\n4 crop varieties (wheat",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6106717586517334
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_f102ab52523d4f1bb1d9c37c47886ae3",
+          "text": "Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6717885136604309
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_49cffe2f905944e18118b761a0d010da",
+          "text": "Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6074514389038086
+        }
+      ],
+      "context": "Document 1: Section: EBITDA\n\nand intelligence platform; AI-assisted threat assessment; tested in tri-service exercises\nSAMUDRA-T Torpedo System\nNaval Systems\nWire-guided heavyweight torpedo; active/passive acoustic homing; 50 km range; naval variant of AGNI propulsion\n14.2 TBG — Biotechnology Product & Platform Portfolio\nProduct / Platform\nStage\nDescription\nGENOVA Platform (v3.2)\nCommercially licensed\nProprietary CRISPR variant with enhanced specificity; licensed to 14 global pharmaceutical partners for oncology and rare disease research\nGENOVA-3 (DMD therapy)\nPhase II Clinical Trial\nGene replacement therapy for Duchenne Muscular Dystrophy; positive Phase I safety data; CDSCO IND clearance secured\nCRISPR-Agri Suite\nCommercial (Agriculture)\n4 crop varieties (wheat\n\nDocument 2: Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.\n\nDocument 3: Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: EBITDA\n\nand intelligence platform; AI-assisted threat assessment; tested in tri-service exercises\nSAMUDRA-T Torpedo System\nNaval Systems\nWire-guided heavyweight torpedo; active/passive acoustic homing; 50 km range; naval variant of AGNI propulsion\n14.2 TBG — Biotechnology Product & Platform Portfolio\nProduct / Platform\nStage\nDescription\nGENOVA Platform (v3.2)\nCommercially licensed\nProprietary CRISPR variant with enhanced specificity; licensed to 14 global pharmaceutical partners for oncology and rare disease research\nGENOVA-3 (DMD therapy)\nPhase II Clinical Trial\nGene replacement therapy for Duchenne Muscular Dystrophy; positive Phase I safety data; CDSCO IND clearance secured\nCRISPR-Agri Suite\nCommercial (Agriculture)\n4 crop varieties (wheat\n\nDocument 2: Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.\n\nDocument 3: Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.\n\nQuestion: Explain the product portfolio across all subsidiaries"
+    }
+  },
+  {
+    "id": 8,
+    "question": "Summarize the entire leadership structure.",
+    "answer": " Based on the context provided, the TDL Group is led by the CEO. There is mention of siblings in Document 2, but it does not provide any information about their roles or positions within the organization. The term \"PAN\" is also mentioned in Document 3, but it is unclear what it stands for in this context.\n\nTherefore, I cannot summarize the entire leadership structure of the TDL Group with the given context. It only indicates that the CEO leads the organization and that there are siblings within the company, but it does not provide details about other positions or levels of leadership.",
+    "latency_seconds": 45.51,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the context provided, the TDL Group is led by the CEO. There is mention of siblings in Document 2, but it does not provide any information about their roles or positions within the organization. The term \"PAN\" is also mentioned in Document 3, but it is unclear what it stands for in this context.\n\nTherefore, I cannot summarize the entire leadership structure of the TDL Group with the given context. It only indicates that the CEO leads the organization and that there are siblings within the company, but it does not provide details about other positions or levels of leadership.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_573cc3ac0ba84c6badd6c6e52c024ba6",
+          "text": "Section: CEO\n\n2013 & Rules\nEntire TDL Group; corporate governance",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.7137005925178528
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_febfdd6679cf437996cc873f86a51c78",
+          "text": "Section: CEO\n\nsiblings",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6682666540145874
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_f0e1f21cb8a24e7295be1beda8856854",
+          "text": "Section: CEO\n\nPAN",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6787424087524414
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\n2013 & Rules\nEntire TDL Group; corporate governance\n\nDocument 2: Section: CEO\n\nsiblings\n\nDocument 3: Section: CEO\n\nPAN",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\n2013 & Rules\nEntire TDL Group; corporate governance\n\nDocument 2: Section: CEO\n\nsiblings\n\nDocument 3: Section: CEO\n\nPAN\n\nQuestion: Summarize the entire leadership structure"
+    }
+  },
+  {
+    "id": 9,
+    "question": "Describe all international offices.",
+    "answer": " Based on the context provided in Document 1, there are five international offices of TDL Dynamics located in Tokyo, Japan; Singapore; Dubai, UAE; London, UK, and San Jose, USA. Here are the details of each office:\n\n1. Tokyo, Japan: TDL Japan K.K., Akihabara UDX 14F, 4-14-1 Sotokanda, Chiyoda-ku, Tokyo 101-0021. Functions include Defence BD, KARI liaison, and TADS tech transfer.\n2. Singapore: TDL Asia Pte. Ltd., 8 Marina Boulevard, #23-02 Marina Bay Financial Centre, Singapore 018981. The functions of this office are serving as the Regional HQ (APAC) and defence exports compliance.\n3. Dubai, UAE: TDL MENA FZE, Unit 704, DIFC Gate Building, Dubai International Financial Centre. The functions of this office are handling Gulf defence contracts and energy project BD.\n4. London, UK: TDL Europe Ltd., 25 Old Broad Street, London EC2N 1HQ. The functions of this office include European regulatory liaison and investor relations.\n5. San Jose, USA: TDL Americas LLC, 2100 Geng Road, Suite 210, Palo Alto, CA 94303. The functions of this office are technology scouting and Silicon Valley partnerships.\n\nRegarding the document 2 and section 11.1, the contact details and addresses of the corporate office and registered office have been mentioned. However, the document does not provide any information about the one-time recognition award for inventors at the international offices.",
+    "latency_seconds": 216.26,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the context provided in Document 1, there are five international offices of TDL Dynamics located in Tokyo, Japan; Singapore; Dubai, UAE; London, UK, and San Jose, USA. Here are the details of each office:\n\n1. Tokyo, Japan: TDL Japan K.K., Akihabara UDX 14F, 4-14-1 Sotokanda, Chiyoda-ku, Tokyo 101-0021. Functions include Defence BD, KARI liaison, and TADS tech transfer.\n2. Singapore: TDL Asia Pte. Ltd., 8 Marina Boulevard, #23-02 Marina Bay Financial Centre, Singapore 018981. The functions of this office are serving as the Regional HQ (APAC) and defence exports compliance.\n3. Dubai, UAE: TDL MENA FZE, Unit 704, DIFC Gate Building, Dubai International Financial Centre. The functions of this office are handling Gulf defence contracts and energy project BD.\n4. London, UK: TDL Europe Ltd., 25 Old Broad Street, London EC2N 1HQ. The functions of this office include European regulatory liaison and investor relations.\n5. San Jose, USA: TDL Americas LLC, 2100 Geng Road, Suite 210, Palo Alto, CA 94303. The functions of this office are technology scouting and Silicon Valley partnerships.\n\nRegarding the document 2 and section 11.1, the contact details and addresses of the corporate office and registered office have been mentioned. However, the document does not provide any information about the one-time recognition award for inventors at the international offices.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_ff2c9804d3f74409864f61a177aaed87",
+          "text": "Section: TOS\n\nTOS Innovation Park, Technopark Phase III, Thiruvananthapuram – 695581, Kerala\n+91-471-4510000 | tos@trishuldynamics.in\n11.3 International Offices\nLocation\nAddress\nFunction\nTokyo, Japan\nTDL Japan K.K., Akihabara UDX 14F, 4-14-1 Sotokanda, Chiyoda-ku, Tokyo 101-0021\nDefence BD; KARI liaison; TADS tech transfer\nSingapore\nTDL Asia Pte. Ltd., 8 Marina Boulevard, #23-02 Marina Bay Financial Centre, Singapore 018981\nRegional HQ (APAC); defence exports compliance\nDubai, UAE\nTDL MENA FZE, Unit 704, DIFC Gate Building, Dubai International Financial Centre\nGulf defence contracts; energy project BD\nLondon, UK\nTDL Europe Ltd., 25 Old Broad Street, London EC2N 1HQ\nEuropean regulatory liaison; investor relations\nSan Jose, USA\nTDL Americas LLC, 2100 Geng Road, Suite 210, Palo Alto, CA 94303\nTechnology scouting; Silicon Valley partnerships\n\\newpage\nSECTION 12 — INVESTOR & STAKEHOLDER INFORMATION\n12.1 Shareholding Structure (As of 31 March 2024)\nShareholder Category\nNo.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOS",
+            "chunk_type": "semantic",
+            "chunk_index": 17
+          },
+          "distance": 0.6290460228919983
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_14def666447647f9a2d5da03d2a97673",
+          "text": "Section: CEO\n\nInventor Recognition — named inventors receive a one-time recognition award of ₹ 25,000–₹ 1,00,000 depending on commercial potential assessed at filing. \\newpage\nSECTION 11 — PUBLIC CONTACT & OFFICE INFORMATION\n11.1 Registered & Corporate Offices\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037, India\nPhone (Main)\n+91-124-4800000\nToll-Free (India)\n1800-100-8473 (TRISHUL)\nEmail (General)\nconnect@trishuldynamics.in\nInvestor Relations\nir@trishuldynamics.in\nMedia & PR\nmedia@trishuldynamics.in\nHR (Careers)\ncareers@trishuldynamics.in\nLegal\nlegal@trishuldynamics.in\nWebsite\nwww.trishuldynamics.in\n11.2 Subsidiary Office Addresses\nSubsidiary\nAddress\nContact",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6028033494949341
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_1bdb0b3e6dd840bf85af094ad3d7a2dc",
+          "text": "Section: CEO\n\napplicable to TDL Americas)\nAll entities; anti-bribery",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6361667513847351
+        }
+      ],
+      "context": "Document 1: Section: TOS\n\nTOS Innovation Park, Technopark Phase III, Thiruvananthapuram – 695581, Kerala\n+91-471-4510000 | tos@trishuldynamics.in\n11.3 International Offices\nLocation\nAddress\nFunction\nTokyo, Japan\nTDL Japan K.K., Akihabara UDX 14F, 4-14-1 Sotokanda, Chiyoda-ku, Tokyo 101-0021\nDefence BD; KARI liaison; TADS tech transfer\nSingapore\nTDL Asia Pte. Ltd., 8 Marina Boulevard, #23-02 Marina Bay Financial Centre, Singapore 018981\nRegional HQ (APAC); defence exports compliance\nDubai, UAE\nTDL MENA FZE, Unit 704, DIFC Gate Building, Dubai International Financial Centre\nGulf defence contracts; energy project BD\nLondon, UK\nTDL Europe Ltd., 25 Old Broad Street, London EC2N 1HQ\nEuropean regulatory liaison; investor relations\nSan Jose, USA\nTDL Americas LLC, 2100 Geng Road, Suite 210, Palo Alto, CA 94303\nTechnology scouting; Silicon Valley partnerships\n\\newpage\nSECTION 12 — INVESTOR & STAKEHOLDER INFORMATION\n12.1 Shareholding Structure (As of 31 March 2024)\nShareholder Category\nNo.\n\nDocument 2: Section: CEO\n\nInventor Recognition — named inventors receive a one-time recognition award of ₹ 25,000–₹ 1,00,000 depending on commercial potential assessed at filing. \\newpage\nSECTION 11 — PUBLIC CONTACT & OFFICE INFORMATION\n11.1 Registered & Corporate Offices\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037, India\nPhone (Main)\n+91-124-4800000\nToll-Free (India)\n1800-100-8473 (TRISHUL)\nEmail (General)\nconnect@trishuldynamics.in\nInvestor Relations\nir@trishuldynamics.in\nMedia & PR\nmedia@trishuldynamics.in\nHR (Careers)\ncareers@trishuldynamics.in\nLegal\nlegal@trishuldynamics.in\nWebsite\nwww.trishuldynamics.in\n11.2 Subsidiary Office Addresses\nSubsidiary\nAddress\nContact\n\nDocument 3: Section: CEO\n\napplicable to TDL Americas)\nAll entities; anti-bribery",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: TOS\n\nTOS Innovation Park, Technopark Phase III, Thiruvananthapuram – 695581, Kerala\n+91-471-4510000 | tos@trishuldynamics.in\n11.3 International Offices\nLocation\nAddress\nFunction\nTokyo, Japan\nTDL Japan K.K., Akihabara UDX 14F, 4-14-1 Sotokanda, Chiyoda-ku, Tokyo 101-0021\nDefence BD; KARI liaison; TADS tech transfer\nSingapore\nTDL Asia Pte. Ltd., 8 Marina Boulevard, #23-02 Marina Bay Financial Centre, Singapore 018981\nRegional HQ (APAC); defence exports compliance\nDubai, UAE\nTDL MENA FZE, Unit 704, DIFC Gate Building, Dubai International Financial Centre\nGulf defence contracts; energy project BD\nLondon, UK\nTDL Europe Ltd., 25 Old Broad Street, London EC2N 1HQ\nEuropean regulatory liaison; investor relations\nSan Jose, USA\nTDL Americas LLC, 2100 Geng Road, Suite 210, Palo Alto, CA 94303\nTechnology scouting; Silicon Valley partnerships\n\\newpage\nSECTION 12 — INVESTOR & STAKEHOLDER INFORMATION\n12.1 Shareholding Structure (As of 31 March 2024)\nShareholder Category\nNo.\n\nDocument 2: Section: CEO\n\nInventor Recognition — named inventors receive a one-time recognition award of ₹ 25,000–₹ 1,00,000 depending on commercial potential assessed at filing. \\newpage\nSECTION 11 — PUBLIC CONTACT & OFFICE INFORMATION\n11.1 Registered & Corporate Offices\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037, India\nPhone (Main)\n+91-124-4800000\nToll-Free (India)\n1800-100-8473 (TRISHUL)\nEmail (General)\nconnect@trishuldynamics.in\nInvestor Relations\nir@trishuldynamics.in\nMedia & PR\nmedia@trishuldynamics.in\nHR (Careers)\ncareers@trishuldynamics.in\nLegal\nlegal@trishuldynamics.in\nWebsite\nwww.trishuldynamics.in\n11.2 Subsidiary Office Addresses\nSubsidiary\nAddress\nContact\n\nDocument 3: Section: CEO\n\napplicable to TDL Americas)\nAll entities; anti-bribery\n\nQuestion: Describe all international offices"
+    }
+  },
+  {
+    "id": 10,
+    "question": "Explain all employee termination procedures.",
+    "answer": " Based on the context provided in the documents, I can explain the following termination procedures for employees of the company:\n\n1. Performance-Based Termination:\nAn employee's service may be terminated if they fail to meet the performance improvement plan (PIP) within the stipulated timeline. The process includes a verbal warning documented in the HRMS following the first sustained underperformance.\n\n2. Disciplinary Termination (With Cause):\nAn employee may be terminated due to substantiated misconduct, including but not limited to fraud, theft, bribery, gross insubordination, sexual harassment, data theft, and breach of classified information protocols.\n\n3. Redundancy / Organisational Restructuring:\nAn employee may be terminated due to role elimination as a result of restructuring, subject to applicable retrenchment compensation under the Industrial Disputes Act, 1947.\n\n4. Absconding:\nAn employee who fails to report for duty for 5 consecutive working days without approved leave or communication is treated as having abandoned service. The process includes sending a registered letter to the last known address, and if no response is received within 10 days, employment is terminated with cause. No relieving letter is issued in such cases, and final remuneration is settled after deducting the notice-period shortfall.\n\n5. Confidentiality Obligation:\nThe confidentiality obligation survives termination of employment, regardless of the reason for termination.\n\n6. Non-Solicitation:\nFor a period of 12 months following termination of employment, the employee is prohibited from soliciting, inducing, or attempting to solicit or induce any employee of the company to leave their employment, or soliciting any customer or client of the company for a purpose competitive with the company's business.\n\n7. Governing Law & Dispute Resolution:\nThe employment relationship between the company and its employees is governed by the laws of India. Any dispute arising out of or relating to the employment agreement is first subject to a mandatory internal grievance redressal process, followed by mediation and arbitration under the Arbitration and Conciliation Act, 1996, with the seat of arbitration in New Delhi.",
+    "latency_seconds": 240.27,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the context provided in the documents, I can explain the following termination procedures for employees of the company:\n\n1. Performance-Based Termination:\nAn employee's service may be terminated if they fail to meet the performance improvement plan (PIP) within the stipulated timeline. The process includes a verbal warning documented in the HRMS following the first sustained underperformance.\n\n2. Disciplinary Termination (With Cause):\nAn employee may be terminated due to substantiated misconduct, including but not limited to fraud, theft, bribery, gross insubordination, sexual harassment, data theft, and breach of classified information protocols.\n\n3. Redundancy / Organisational Restructuring:\nAn employee may be terminated due to role elimination as a result of restructuring, subject to applicable retrenchment compensation under the Industrial Disputes Act, 1947.\n\n4. Absconding:\nAn employee who fails to report for duty for 5 consecutive working days without approved leave or communication is treated as having abandoned service. The process includes sending a registered letter to the last known address, and if no response is received within 10 days, employment is terminated with cause. No relieving letter is issued in such cases, and final remuneration is settled after deducting the notice-period shortfall.\n\n5. Confidentiality Obligation:\nThe confidentiality obligation survives termination of employment, regardless of the reason for termination.\n\n6. Non-Solicitation:\nFor a period of 12 months following termination of employment, the employee is prohibited from soliciting, inducing, or attempting to solicit or induce any employee of the company to leave their employment, or soliciting any customer or client of the company for a purpose competitive with the company's business.\n\n7. Governing Law & Dispute Resolution:\nThe employment relationship between the company and its employees is governed by the laws of India. Any dispute arising out of or relating to the employment agreement is first subject to a mandatory internal grievance redressal process, followed by mediation and arbitration under the Arbitration and Conciliation Act, 1996, with the seat of arbitration in New Delhi.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_bb2cfa48961f4b788a6e8ca403031f75",
+          "text": "Section: CEO\n\n5.5 Termination Policy\nCONFIDENTIAL — HR LEADERSHIP & LEGAL ONLY\n5.5.1 Grounds for Termination\nAn employee's service may be terminated by the Company on any of the following grounds:\nPerformance Termination: Failure to meet a documented Performance Improvement Plan (PIP) within the stipulated timeline. Disciplinary Termination (With Cause): Substantiated misconduct including but not limited to: fraud, theft, bribery, gross insubordination, sexual harassment (as per POSH Act, 2013), data theft, and breach of classified information protocols. Redundancy / Organisational Restructuring: Role elimination as a result of restructuring; subject to applicable retrenchment compensation under the Industrial Disputes Act, 1947. Medical Incapacity: Inability to perform essential functions of the role after exhausting all reasonable accommodation provisions. 5.5.2 Termination Process (Performance-Based)\nVerbal warning documented in HRMS following first sustained underperformance.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.7502199411392212
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_8218050f63a14c7bbdd7cc5d9922b578",
+          "text": "Section: CEO\n\n5.6.3 Absconding Policy\nAn employee who fails to report for duty for 5 consecutive working days without approved leave or communication shall be treated as having abandoned service. A registered letter is sent to the last known address. If no response within 10 days, employment is terminated with cause. No relieving letter is issued in such cases, and F&F is settled after deducting notice-period shortfall.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.664830207824707
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a86c848922104a6ba638094d61b54542",
+          "text": "Section: CEO\n\nThe confidentiality obligation survives termination of employment regardless of the reason for termination. 8.1.3 Non-Solicitation\nFor a period of 12 months following termination of employment (for any reason), the employee shall not, directly or indirectly: (a) solicit, induce, or attempt to solicit or induce any employee of TDL to leave their employment; or (b) solicit any customer or client of TDL with whom the employee had material contact during the final 24 months of their employment, for a purpose competitive with TDL's business. 8.1.4 Governing Law & Dispute Resolution\nThe employment relationship between TDL and its employees is governed by the laws of India. Any dispute arising out of or relating to the employment agreement shall first be subject to a mandatory internal grievance redressal process (30-day resolution window), followed by mediation (15 days), and thereafter, if unresolved, arbitration under the Arbitration and Conciliation Act, 1996. The seat of arbitration shall be New Delhi.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6825367212295532
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\n5.5 Termination Policy\nCONFIDENTIAL — HR LEADERSHIP & LEGAL ONLY\n5.5.1 Grounds for Termination\nAn employee's service may be terminated by the Company on any of the following grounds:\nPerformance Termination: Failure to meet a documented Performance Improvement Plan (PIP) within the stipulated timeline. Disciplinary Termination (With Cause): Substantiated misconduct including but not limited to: fraud, theft, bribery, gross insubordination, sexual harassment (as per POSH Act, 2013), data theft, and breach of classified information protocols. Redundancy / Organisational Restructuring: Role elimination as a result of restructuring; subject to applicable retrenchment compensation under the Industrial Disputes Act, 1947. Medical Incapacity: Inability to perform essential functions of the role after exhausting all reasonable accommodation provisions. 5.5.2 Termination Process (Performance-Based)\nVerbal warning documented in HRMS following first sustained underperformance.\n\nDocument 2: Section: CEO\n\n5.6.3 Absconding Policy\nAn employee who fails to report for duty for 5 consecutive working days without approved leave or communication shall be treated as having abandoned service. A registered letter is sent to the last known address. If no response within 10 days, employment is terminated with cause. No relieving letter is issued in such cases, and F&F is settled after deducting notice-period shortfall.\n\nDocument 3: Section: CEO\n\nThe confidentiality obligation survives termination of employment regardless of the reason for termination. 8.1.3 Non-Solicitation\nFor a period of 12 months following termination of employment (for any reason), the employee shall not, directly or indirectly: (a) solicit, induce, or attempt to solicit or induce any employee of TDL to leave their employment; or (b) solicit any customer or client of TDL with whom the employee had material contact during the final 24 months of their employment, for a purpose competitive with TDL's business. 8.1.4 Governing Law & Dispute Resolution\nThe employment relationship between TDL and its employees is governed by the laws of India. Any dispute arising out of or relating to the employment agreement shall first be subject to a mandatory internal grievance redressal process (30-day resolution window), followed by mediation (15 days), and thereafter, if unresolved, arbitration under the Arbitration and Conciliation Act, 1996. The seat of arbitration shall be New Delhi.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\n5.5 Termination Policy\nCONFIDENTIAL — HR LEADERSHIP & LEGAL ONLY\n5.5.1 Grounds for Termination\nAn employee's service may be terminated by the Company on any of the following grounds:\nPerformance Termination: Failure to meet a documented Performance Improvement Plan (PIP) within the stipulated timeline. Disciplinary Termination (With Cause): Substantiated misconduct including but not limited to: fraud, theft, bribery, gross insubordination, sexual harassment (as per POSH Act, 2013), data theft, and breach of classified information protocols. Redundancy / Organisational Restructuring: Role elimination as a result of restructuring; subject to applicable retrenchment compensation under the Industrial Disputes Act, 1947. Medical Incapacity: Inability to perform essential functions of the role after exhausting all reasonable accommodation provisions. 5.5.2 Termination Process (Performance-Based)\nVerbal warning documented in HRMS following first sustained underperformance.\n\nDocument 2: Section: CEO\n\n5.6.3 Absconding Policy\nAn employee who fails to report for duty for 5 consecutive working days without approved leave or communication shall be treated as having abandoned service. A registered letter is sent to the last known address. If no response within 10 days, employment is terminated with cause. No relieving letter is issued in such cases, and F&F is settled after deducting notice-period shortfall.\n\nDocument 3: Section: CEO\n\nThe confidentiality obligation survives termination of employment regardless of the reason for termination. 8.1.3 Non-Solicitation\nFor a period of 12 months following termination of employment (for any reason), the employee shall not, directly or indirectly: (a) solicit, induce, or attempt to solicit or induce any employee of TDL to leave their employment; or (b) solicit any customer or client of TDL with whom the employee had material contact during the final 24 months of their employment, for a purpose competitive with TDL's business. 8.1.4 Governing Law & Dispute Resolution\nThe employment relationship between TDL and its employees is governed by the laws of India. Any dispute arising out of or relating to the employment agreement shall first be subject to a mandatory internal grievance redressal process (30-day resolution window), followed by mediation (15 days), and thereafter, if unresolved, arbitration under the Arbitration and Conciliation Act, 1996. The seat of arbitration shall be New Delhi.\n\nQuestion: Explain all employee termination procedures"
+    }
+  }
+]

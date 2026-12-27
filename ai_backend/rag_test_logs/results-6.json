@@ -1,0 +1,772 @@
+[
+  {
+    "id": 1,
+    "question": "What was FY24 revenue?",
+    "answer": " The revenue for FY24 was ₹ 7,800 Crore as per the context provided in Document 2.",
+    "latency_seconds": 2.05,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The revenue for FY24 was ₹ 7,800 Crore as per the context provided in Document 2.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a650b267eb0e4efe85688b19bfda0e05",
+          "text": "Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOTAL",
+            "chunk_type": "semantic",
+            "chunk_index": 18
+          },
+          "distance": 0.7202677726745605
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_b3ef3e978e2c4c6e91006966fb3e51c5",
+          "text": "Section: CEO\n\nDr. Ananya Iyer\nEmployees\n~5,100\nRevenue (FY24)\n₹ 7,800 Crore\nKey Clients\nISRO, IN-SPACe, DoT (India), Singapore Space & Technology Ltd., UAE Space Agency\nCore Business Areas\nEarth Observation Satellites: Multi-spectral and synthetic aperture radar (SAR) satellites for agricultural monitoring, border surveillance, and disaster management. Fleet: TOS-1 through TOS-4 (operational). Communication Satellites: Geo-stationary and LEO communication payloads; TOS holds spectrum licensing for 12 Ka-band transponders. Launch Vehicle Systems: Propulsion sub-systems, payload fairings, and avionics integration for launch vehicles; active partner to ISRO's PSLV and GSLV Mk-III programmes. Space Situational Awareness (SSA): Ground-based optical and radar tracking stations; debris monitoring; conjunction analysis services. Deep Space Research: Early-stage programme targeting lunar resource mapping in collaboration with IISc and the Indian Space Research Organisation.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5634998083114624
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_869d831df6674849a09edcd807b8ea7e",
+          "text": "Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.589539647102356
+        }
+      ],
+      "context": "Document 1: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nDocument 2: Section: CEO\n\nDr. Ananya Iyer\nEmployees\n~5,100\nRevenue (FY24)\n₹ 7,800 Crore\nKey Clients\nISRO, IN-SPACe, DoT (India), Singapore Space & Technology Ltd., UAE Space Agency\nCore Business Areas\nEarth Observation Satellites: Multi-spectral and synthetic aperture radar (SAR) satellites for agricultural monitoring, border surveillance, and disaster management. Fleet: TOS-1 through TOS-4 (operational). Communication Satellites: Geo-stationary and LEO communication payloads; TOS holds spectrum licensing for 12 Ka-band transponders. Launch Vehicle Systems: Propulsion sub-systems, payload fairings, and avionics integration for launch vehicles; active partner to ISRO's PSLV and GSLV Mk-III programmes. Space Situational Awareness (SSA): Ground-based optical and radar tracking stations; debris monitoring; conjunction analysis services. Deep Space Research: Early-stage programme targeting lunar resource mapping in collaboration with IISc and the Indian Space Research Organisation.\n\nDocument 3: Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nDocument 2: Section: CEO\n\nDr. Ananya Iyer\nEmployees\n~5,100\nRevenue (FY24)\n₹ 7,800 Crore\nKey Clients\nISRO, IN-SPACe, DoT (India), Singapore Space & Technology Ltd., UAE Space Agency\nCore Business Areas\nEarth Observation Satellites: Multi-spectral and synthetic aperture radar (SAR) satellites for agricultural monitoring, border surveillance, and disaster management. Fleet: TOS-1 through TOS-4 (operational). Communication Satellites: Geo-stationary and LEO communication payloads; TOS holds spectrum licensing for 12 Ka-band transponders. Launch Vehicle Systems: Propulsion sub-systems, payload fairings, and avionics integration for launch vehicles; active partner to ISRO's PSLV and GSLV Mk-III programmes. Space Situational Awareness (SSA): Ground-based optical and radar tracking stations; debris monitoring; conjunction analysis services. Deep Space Research: Early-stage programme targeting lunar resource mapping in collaboration with IISc and the Indian Space Research Organisation.\n\nDocument 3: Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?\n\nQuestion: What was FY 24 revenue"
+    }
+  },
+  {
+    "id": 2,
+    "question": "What was FY24 EBITDA?",
+    "answer": " The context from Document 1 does not provide the FY 24 EBITDA figure. However, Document 2 states that the EBITDA for FY 24 was ₹ 14,900 Crore.",
+    "latency_seconds": 111.48,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The context from Document 1 does not provide the FY 24 EBITDA figure. However, Document 2 states that the EBITDA for FY 24 was ₹ 14,900 Crore.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_869d831df6674849a09edcd807b8ea7e",
+          "text": "Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6661537885665894
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_fd08cbacf4f24ec089f0b44852419812",
+          "text": "Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6151067614555359
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a650b267eb0e4efe85688b19bfda0e05",
+          "text": "Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOTAL",
+            "chunk_type": "semantic",
+            "chunk_index": 18
+          },
+          "distance": 0.6483350992202759
+        }
+      ],
+      "context": "Document 1: Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?\n\nDocument 2: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 3: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?\n\nDocument 2: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 3: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nQuestion: What was FY 24 EBITDA?"
+    }
+  },
+  {
+    "id": 3,
+    "question": "What was FY24 PAT?",
+    "answer": " I apologize for the confusion in your question. The context provided does not contain information about a \"FY 24 path\" or a \"PAN\" (Per Annum) figure for the consolidated revenue in FY2024. It only mentions the consolidated revenue for that fiscal year, which is ₹ 68,400 Crore or approximately USD ~8.2 Billion.",
+    "latency_seconds": 74.12,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " I apologize for the confusion in your question. The context provided does not contain information about a \"FY 24 path\" or a \"PAN\" (Per Annum) figure for the consolidated revenue in FY2024. It only mentions the consolidated revenue for that fiscal year, which is ₹ 68,400 Crore or approximately USD ~8.2 Billion.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a650b267eb0e4efe85688b19bfda0e05",
+          "text": "Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOTAL",
+            "chunk_type": "semantic",
+            "chunk_index": 18
+          },
+          "distance": 0.5823125839233398
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_b50d62f4791c4c40880c803ab85d9161",
+          "text": "Section: CEO\n\nThe mechanism is administered by an independent third-party ethics hotline service (CLEARPATH INTEGRITY SERVICES) and provides the following channels:\nOnline: www.clearpath-tdl.in (anonymous submission available)\nTelephone: 1800-000-VIGIL (toll-free, 24x7)\nEmail: vigil@clearpath-tdl.in\nSealed post: addressed to the Audit Committee Chairperson, TDL Corporate Office\nAll disclosures are investigated by the Audit Committee. Retaliation against any person who has made a disclosure in good faith is a serious disciplinary violation. The identity of the complainant is kept confidential to the maximum extent possible. \\newpage\nSECTION 7 — EMPLOYEE HANDBOOK\n7.1 Welcome from the CEO\nDear Colleague,\nWelcome to Trishul Dynamics. You have joined a company that builds things that matter — things that protect lives on the front lines, that treat diseases doctors once called untreatable, that help communities power their homes without burning the planet, and that put India's signature in the stars above.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.556327223777771
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_f0e1f21cb8a24e7295be1beda8856854",
+          "text": "Section: CEO\n\nPAN",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5610089302062988
+        }
+      ],
+      "context": "Document 1: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nDocument 2: Section: CEO\n\nThe mechanism is administered by an independent third-party ethics hotline service (CLEARPATH INTEGRITY SERVICES) and provides the following channels:\nOnline: www.clearpath-tdl.in (anonymous submission available)\nTelephone: 1800-000-VIGIL (toll-free, 24x7)\nEmail: vigil@clearpath-tdl.in\nSealed post: addressed to the Audit Committee Chairperson, TDL Corporate Office\nAll disclosures are investigated by the Audit Committee. Retaliation against any person who has made a disclosure in good faith is a serious disciplinary violation. The identity of the complainant is kept confidential to the maximum extent possible. \\newpage\nSECTION 7 — EMPLOYEE HANDBOOK\n7.1 Welcome from the CEO\nDear Colleague,\nWelcome to Trishul Dynamics. You have joined a company that builds things that matter — things that protect lives on the front lines, that treat diseases doctors once called untreatable, that help communities power their homes without burning the planet, and that put India's signature in the stars above.\n\nDocument 3: Section: CEO\n\nPAN",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nDocument 2: Section: CEO\n\nThe mechanism is administered by an independent third-party ethics hotline service (CLEARPATH INTEGRITY SERVICES) and provides the following channels:\nOnline: www.clearpath-tdl.in (anonymous submission available)\nTelephone: 1800-000-VIGIL (toll-free, 24x7)\nEmail: vigil@clearpath-tdl.in\nSealed post: addressed to the Audit Committee Chairperson, TDL Corporate Office\nAll disclosures are investigated by the Audit Committee. Retaliation against any person who has made a disclosure in good faith is a serious disciplinary violation. The identity of the complainant is kept confidential to the maximum extent possible. \\newpage\nSECTION 7 — EMPLOYEE HANDBOOK\n7.1 Welcome from the CEO\nDear Colleague,\nWelcome to Trishul Dynamics. You have joined a company that builds things that matter — things that protect lives on the front lines, that treat diseases doctors once called untreatable, that help communities power their homes without burning the planet, and that put India's signature in the stars above.\n\nDocument 3: Section: CEO\n\nPAN\n\nQuestion: What was FY 24 path"
+    }
+  },
+  {
+    "id": 4,
+    "question": "What is the debt to equity ratio?",
+    "answer": " The debt-to-equity ratio is 0.38x, as mentioned in the context from Document 1.",
+    "latency_seconds": 88.91,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The debt-to-equity ratio is 0.38x, as mentioned in the context from Document 1.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_fd08cbacf4f24ec089f0b44852419812",
+          "text": "Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6693621873855591
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3c87aacca3fc4a018363e5b02cba4445",
+          "text": "Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOS",
+            "chunk_type": "semantic",
+            "chunk_index": 17
+          },
+          "distance": 0.6560640931129456
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a650b267eb0e4efe85688b19bfda0e05",
+          "text": "Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOTAL",
+            "chunk_type": "semantic",
+            "chunk_index": 18
+          },
+          "distance": 0.647674560546875
+        }
+      ],
+      "context": "Document 1: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 2: Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%\n\nDocument 3: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 2: Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%\n\nDocument 3: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nQuestion: What is the debt to equity ration"
+    }
+  },
+  {
+    "id": 5,
+    "question": "How much did TADS generate in revenue?",
+    "answer": " Based on the context provided, TDL's revenue crossed ₹ 10,000 Crore in 2011. However, the context does not directly mention the revenue generated by TADS specifically. Therefore, I cannot accurately answer the question with the given context.",
+    "latency_seconds": 118.53,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the context provided, TDL's revenue crossed ₹ 10,000 Crore in 2011. However, the context does not directly mention the revenue generated by TADS specifically. Therefore, I cannot accurately answer the question with the given context.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_19948155b7194f3084ab5f11ce4c735e",
+          "text": "Section: CIN\n\n2023\nTBG's gene therapy platform GENOVA-3 receives CDSCO approval for Phase II clinical trials. 2024\nTDL Group revenue reaches ₹ 68,400 Crore. Total employees: 31,500. TOS-4 multi-spectral earth observation satellite launched. \\newpage\nSECTION 4 — SUBSIDIARIES & THEIR RESPONSIBILITIES\n4.1 Trishul Aerospace & Defence Systems (TADS)\nFull Legal Name\nTrishul Aerospace & Defence Systems Pvt. Ltd.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6373395323753357
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_6ec3f0cfa1b64b7b85e68cfcaefb04f0",
+          "text": "Section: CIN\n\nHeadcount reaches 8,500. Dubai regional office inaugurated. 2013\nTDL signs MoU with Japan's Kyushu Advanced Research Institute (KARI) for next-generation composite materials. 2015\nTADS awarded ₹ 12,000 Crore contract for 480-unit indigenous UAV fleet for Indian Army (Project GARUDA). 2017\nTrishul Clean Horizons Ltd. (TCH) incorporated. Bengaluru facility begins development of perovskite solar cells. 2018\nTDL crosses ₹ 30,000 Crore in annual revenue. London office established as TDL Europe Ltd. 2019\nMs. Aditi Prasad appointed MD & CEO. TDL 2030 Transformation Roadmap launched. Acquisition of Zenith BioSciences (₹ 4,200 Crore). 2020\nZenith BioSciences rebranded as Trishul BioGenesis Pvt. Ltd. (TBG). CRISPR-Agri platform commercialised. 2021\nTrishul Orbital Systems Ltd. (TOS) incorporated. TOS-1 communication satellite launched via ISRO PSLV. San Jose office opens. 2022\nTCH's first 500 MW green hydrogen plant commissioned in Rajasthan. TDL wins DRDO Best Industry Partner Award.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.5920777320861816
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_0562a0b999ef400c968dc678ec4918c6",
+          "text": "Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6597403883934021
+        }
+      ],
+      "context": "Document 1: Section: CIN\n\n2023\nTBG's gene therapy platform GENOVA-3 receives CDSCO approval for Phase II clinical trials. 2024\nTDL Group revenue reaches ₹ 68,400 Crore. Total employees: 31,500. TOS-4 multi-spectral earth observation satellite launched. \\newpage\nSECTION 4 — SUBSIDIARIES & THEIR RESPONSIBILITIES\n4.1 Trishul Aerospace & Defence Systems (TADS)\nFull Legal Name\nTrishul Aerospace & Defence Systems Pvt. Ltd.\n\nDocument 2: Section: CIN\n\nHeadcount reaches 8,500. Dubai regional office inaugurated. 2013\nTDL signs MoU with Japan's Kyushu Advanced Research Institute (KARI) for next-generation composite materials. 2015\nTADS awarded ₹ 12,000 Crore contract for 480-unit indigenous UAV fleet for Indian Army (Project GARUDA). 2017\nTrishul Clean Horizons Ltd. (TCH) incorporated. Bengaluru facility begins development of perovskite solar cells. 2018\nTDL crosses ₹ 30,000 Crore in annual revenue. London office established as TDL Europe Ltd. 2019\nMs. Aditi Prasad appointed MD & CEO. TDL 2030 Transformation Roadmap launched. Acquisition of Zenith BioSciences (₹ 4,200 Crore). 2020\nZenith BioSciences rebranded as Trishul BioGenesis Pvt. Ltd. (TBG). CRISPR-Agri platform commercialised. 2021\nTrishul Orbital Systems Ltd. (TOS) incorporated. TOS-1 communication satellite launched via ISRO PSLV. San Jose office opens. 2022\nTCH's first 500 MW green hydrogen plant commissioned in Rajasthan. TDL wins DRDO Best Industry Partner Award.\n\nDocument 3: Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CIN\n\n2023\nTBG's gene therapy platform GENOVA-3 receives CDSCO approval for Phase II clinical trials. 2024\nTDL Group revenue reaches ₹ 68,400 Crore. Total employees: 31,500. TOS-4 multi-spectral earth observation satellite launched. \\newpage\nSECTION 4 — SUBSIDIARIES & THEIR RESPONSIBILITIES\n4.1 Trishul Aerospace & Defence Systems (TADS)\nFull Legal Name\nTrishul Aerospace & Defence Systems Pvt. Ltd.\n\nDocument 2: Section: CIN\n\nHeadcount reaches 8,500. Dubai regional office inaugurated. 2013\nTDL signs MoU with Japan's Kyushu Advanced Research Institute (KARI) for next-generation composite materials. 2015\nTADS awarded ₹ 12,000 Crore contract for 480-unit indigenous UAV fleet for Indian Army (Project GARUDA). 2017\nTrishul Clean Horizons Ltd. (TCH) incorporated. Bengaluru facility begins development of perovskite solar cells. 2018\nTDL crosses ₹ 30,000 Crore in annual revenue. London office established as TDL Europe Ltd. 2019\nMs. Aditi Prasad appointed MD & CEO. TDL 2030 Transformation Roadmap launched. Acquisition of Zenith BioSciences (₹ 4,200 Crore). 2020\nZenith BioSciences rebranded as Trishul BioGenesis Pvt. Ltd. (TBG). CRISPR-Agri platform commercialised. 2021\nTrishul Orbital Systems Ltd. (TOS) incorporated. TOS-1 communication satellite launched via ISRO PSLV. San Jose office opens. 2022\nTCH's first 500 MW green hydrogen plant commissioned in Rajasthan. TDL wins DRDO Best Industry Partner Award.\n\nDocument 3: Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.\n\nQuestion: How much did TADS generate in revenue"
+    }
+  },
+  {
+    "id": 6,
+    "question": "How many employees work at TBG?",
+    "answer": " Based on the provided context, there is no information about the number of employees in any specific category or tag. The context focuses on WFH eligibility, bench tiers, and resignation process.",
+    "latency_seconds": 161.93,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the provided context, there is no information about the number of employees in any specific category or tag. The context focuses on WFH eligibility, bench tiers, and resignation process.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_edbd6854103b477a99b41363e21464c8",
+          "text": "Section: CEO\n\nThe following categories are excluded from WFH eligibility: manufacturing and production staff, laboratory bench scientists at TBG, TADS classified facility employees, and employees under a formal PIP. 5.8.2 Hybrid Work Schedule\nEmployee Category\nOffice Days / Week\nWFH Days / Week\nIndividual Contributors (IC)\n3 days\n2 days\nTeam Leads & Managers\n4 days\n1 day\nSenior Managers & Above\n5 days (default)\nBy CXO discretion\nSpecialised Researchers (TBG / TOS)\n5 days lab/facility\nNot applicable\nDefence Systems Staff (TADS)\n5 days (facility-bound)\nNot applicable (security mandate)\n5.8.3 WFH Rules\nWFH days must be pre-approved in MyTDL at least 24 hours in advance. Employees must be reachable on all standard communication channels (Teams, email, phone) during core hours (10:00–18:00 IST). Classified or sensitive data must never be accessed from personal networks without approved VPN and endpoint security tools. TDL provides eligible employees with a one-time WFH equipment allowance of ₹ 15,000 for ergonomic setup.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5808640718460083
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_88a6e4c337b74262824f9bf2a3c9c0e2",
+          "text": "Section: CEO\n\n5.3.1 Definition\nAn employee is considered 'on bench' when they are not billable to a client engagement or internal project for a continuous period exceeding 10 working days, and have been formally logged in TALENTBRIDGE as 'Unallocated'. 5.3.2 Bench Tiers & Manager Actions\nBench Duration\nTier\nEmployee Obligation\nHR/Manager Action\n0–30 days\nGreen Bench\nUpskilling via TDL Academy; internal project support\nNo action; normal payroll\n31–60 days\nAmber Bench\nMandatory project-readiness sprint; 2 internal applications per week\nHRBP meeting; allocation plan documented\n61–90 days\nRed Bench\nSkill gap assessment; redeployment counselling\nPIP consideration; Business Head notification\n90+ days\nCritical Bench\nVoluntary separation options discussed\nRetrenchment process initiated per applicable labour law\nSalary is maintained in full during Green and Amber Bench. Variable pay components may be withheld from 61 days onward.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5870084166526794
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_d790d07388a24d34a6df9bdeb6d8ca5a",
+          "text": "Section: CEO\n\n5.6.1 Process\nEmployee submits resignation via MyTDL portal with effective date. Manager acknowledges within 2 working days. Retention conversation may be initiated (optional). HR confirms notice period, last working day, and exit formalities. Knowledge Transfer (KT) plan must be completed within the notice period. Exit interview (mandatory) — conducted by HRBP, online or in-person. Asset return, system access revocation, and clearance from all departments obtained. Relieving Letter and Experience Certificate issued within 30 working days of last day. Full & Final Settlement (F&F) processed within 45 days of last working day. 5.6.2 Notice Period Buyout\nEmployees may request notice period buyout (NPB) if they need to leave before serving the full notice. NPB is at the Company's discretion and is not a right. NPB amount = (Basic + DA) × remaining notice days / 30. Buyout requests must be submitted through the HRBP.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5810794234275818
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\nThe following categories are excluded from WFH eligibility: manufacturing and production staff, laboratory bench scientists at TBG, TADS classified facility employees, and employees under a formal PIP. 5.8.2 Hybrid Work Schedule\nEmployee Category\nOffice Days / Week\nWFH Days / Week\nIndividual Contributors (IC)\n3 days\n2 days\nTeam Leads & Managers\n4 days\n1 day\nSenior Managers & Above\n5 days (default)\nBy CXO discretion\nSpecialised Researchers (TBG / TOS)\n5 days lab/facility\nNot applicable\nDefence Systems Staff (TADS)\n5 days (facility-bound)\nNot applicable (security mandate)\n5.8.3 WFH Rules\nWFH days must be pre-approved in MyTDL at least 24 hours in advance. Employees must be reachable on all standard communication channels (Teams, email, phone) during core hours (10:00–18:00 IST). Classified or sensitive data must never be accessed from personal networks without approved VPN and endpoint security tools. TDL provides eligible employees with a one-time WFH equipment allowance of ₹ 15,000 for ergonomic setup.\n\nDocument 2: Section: CEO\n\n5.3.1 Definition\nAn employee is considered 'on bench' when they are not billable to a client engagement or internal project for a continuous period exceeding 10 working days, and have been formally logged in TALENTBRIDGE as 'Unallocated'. 5.3.2 Bench Tiers & Manager Actions\nBench Duration\nTier\nEmployee Obligation\nHR/Manager Action\n0–30 days\nGreen Bench\nUpskilling via TDL Academy; internal project support\nNo action; normal payroll\n31–60 days\nAmber Bench\nMandatory project-readiness sprint; 2 internal applications per week\nHRBP meeting; allocation plan documented\n61–90 days\nRed Bench\nSkill gap assessment; redeployment counselling\nPIP consideration; Business Head notification\n90+ days\nCritical Bench\nVoluntary separation options discussed\nRetrenchment process initiated per applicable labour law\nSalary is maintained in full during Green and Amber Bench. Variable pay components may be withheld from 61 days onward.\n\nDocument 3: Section: CEO\n\n5.6.1 Process\nEmployee submits resignation via MyTDL portal with effective date. Manager acknowledges within 2 working days. Retention conversation may be initiated (optional). HR confirms notice period, last working day, and exit formalities. Knowledge Transfer (KT) plan must be completed within the notice period. Exit interview (mandatory) — conducted by HRBP, online or in-person. Asset return, system access revocation, and clearance from all departments obtained. Relieving Letter and Experience Certificate issued within 30 working days of last day. Full & Final Settlement (F&F) processed within 45 days of last working day. 5.6.2 Notice Period Buyout\nEmployees may request notice period buyout (NPB) if they need to leave before serving the full notice. NPB is at the Company's discretion and is not a right. NPB amount = (Basic + DA) × remaining notice days / 30. Buyout requests must be submitted through the HRBP.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\nThe following categories are excluded from WFH eligibility: manufacturing and production staff, laboratory bench scientists at TBG, TADS classified facility employees, and employees under a formal PIP. 5.8.2 Hybrid Work Schedule\nEmployee Category\nOffice Days / Week\nWFH Days / Week\nIndividual Contributors (IC)\n3 days\n2 days\nTeam Leads & Managers\n4 days\n1 day\nSenior Managers & Above\n5 days (default)\nBy CXO discretion\nSpecialised Researchers (TBG / TOS)\n5 days lab/facility\nNot applicable\nDefence Systems Staff (TADS)\n5 days (facility-bound)\nNot applicable (security mandate)\n5.8.3 WFH Rules\nWFH days must be pre-approved in MyTDL at least 24 hours in advance. Employees must be reachable on all standard communication channels (Teams, email, phone) during core hours (10:00–18:00 IST). Classified or sensitive data must never be accessed from personal networks without approved VPN and endpoint security tools. TDL provides eligible employees with a one-time WFH equipment allowance of ₹ 15,000 for ergonomic setup.\n\nDocument 2: Section: CEO\n\n5.3.1 Definition\nAn employee is considered 'on bench' when they are not billable to a client engagement or internal project for a continuous period exceeding 10 working days, and have been formally logged in TALENTBRIDGE as 'Unallocated'. 5.3.2 Bench Tiers & Manager Actions\nBench Duration\nTier\nEmployee Obligation\nHR/Manager Action\n0–30 days\nGreen Bench\nUpskilling via TDL Academy; internal project support\nNo action; normal payroll\n31–60 days\nAmber Bench\nMandatory project-readiness sprint; 2 internal applications per week\nHRBP meeting; allocation plan documented\n61–90 days\nRed Bench\nSkill gap assessment; redeployment counselling\nPIP consideration; Business Head notification\n90+ days\nCritical Bench\nVoluntary separation options discussed\nRetrenchment process initiated per applicable labour law\nSalary is maintained in full during Green and Amber Bench. Variable pay components may be withheld from 61 days onward.\n\nDocument 3: Section: CEO\n\n5.6.1 Process\nEmployee submits resignation via MyTDL portal with effective date. Manager acknowledges within 2 working days. Retention conversation may be initiated (optional). HR confirms notice period, last working day, and exit formalities. Knowledge Transfer (KT) plan must be completed within the notice period. Exit interview (mandatory) — conducted by HRBP, online or in-person. Asset return, system access revocation, and clearance from all departments obtained. Relieving Letter and Experience Certificate issued within 30 working days of last day. Full & Final Settlement (F&F) processed within 45 days of last working day. 5.6.2 Notice Period Buyout\nEmployees may request notice period buyout (NPB) if they need to leave before serving the full notice. NPB is at the Company's discretion and is not a right. NPB amount = (Basic + DA) × remaining notice days / 30. Buyout requests must be submitted through the HRBP.\n\nQuestion: How many employees work at tag"
+    }
+  },
+  {
+    "id": 7,
+    "question": "What is the company's market capitalization?",
+    "answer": " Based on the context provided, the company's market capitalization is approximately ₹ 1,85,000 Crore (as of 31 March 2024).",
+    "latency_seconds": 75.48,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the context provided, the company's market capitalization is approximately ₹ 1,85,000 Crore (as of 31 March 2024).",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_fd08cbacf4f24ec089f0b44852419812",
+          "text": "Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6237502098083496
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3c87aacca3fc4a018363e5b02cba4445",
+          "text": "Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOS",
+            "chunk_type": "semantic",
+            "chunk_index": 17
+          },
+          "distance": 0.6566154360771179
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_c7c9462a294747c1b949318f5156542a",
+          "text": "Section: CIN\n\nL74900HR1998PLC034721\nStock Ticker\nNSE: TRISHULDYN | BSE: 542189\nType of Entity\nPublic Limited Company (Listed)\nIncorporated On\n14 March 1998\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037\nWebsite\nwww.trishuldynamics.in\nEmail (Corporate)\ncorporate@trishuldynamics.in\nGroup Revenue (FY24)\n₹ 68,400 Crore (~USD 8.2 Billion)\nTotal Employees\n~31,500 (Global, as of Q4 FY2024)\nOwnership Structure\nMixed: NSE/BSE-listed (51% public float) + Aryan Capital Consortium (49%)\n1.2 Mission, Vision & Core Values\nMission\nTo engineer solutions that secure nations, heal lives, and sustain the planet — through relentless innovation, rigorous science, and an unwavering commitment to ethical enterprise. Vision\nBy 2035, Trishul Dynamics Ltd.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.5925316214561462
+        }
+      ],
+      "context": "Document 1: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 2: Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%\n\nDocument 3: Section: CIN\n\nL74900HR1998PLC034721\nStock Ticker\nNSE: TRISHULDYN | BSE: 542189\nType of Entity\nPublic Limited Company (Listed)\nIncorporated On\n14 March 1998\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037\nWebsite\nwww.trishuldynamics.in\nEmail (Corporate)\ncorporate@trishuldynamics.in\nGroup Revenue (FY24)\n₹ 68,400 Crore (~USD 8.2 Billion)\nTotal Employees\n~31,500 (Global, as of Q4 FY2024)\nOwnership Structure\nMixed: NSE/BSE-listed (51% public float) + Aryan Capital Consortium (49%)\n1.2 Mission, Vision & Core Values\nMission\nTo engineer solutions that secure nations, heal lives, and sustain the planet — through relentless innovation, rigorous science, and an unwavering commitment to ethical enterprise. Vision\nBy 2035, Trishul Dynamics Ltd.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 2: Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%\n\nDocument 3: Section: CIN\n\nL74900HR1998PLC034721\nStock Ticker\nNSE: TRISHULDYN | BSE: 542189\nType of Entity\nPublic Limited Company (Listed)\nIncorporated On\n14 March 1998\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037\nWebsite\nwww.trishuldynamics.in\nEmail (Corporate)\ncorporate@trishuldynamics.in\nGroup Revenue (FY24)\n₹ 68,400 Crore (~USD 8.2 Billion)\nTotal Employees\n~31,500 (Global, as of Q4 FY2024)\nOwnership Structure\nMixed: NSE/BSE-listed (51% public float) + Aryan Capital Consortium (49%)\n1.2 Mission, Vision & Core Values\nMission\nTo engineer solutions that secure nations, heal lives, and sustain the planet — through relentless innovation, rigorous science, and an unwavering commitment to ethical enterprise. Vision\nBy 2035, Trishul Dynamics Ltd.\n\nQuestion: What is the company's market capitalization"
+    }
+  },
+  {
+    "id": 8,
+    "question": "What percentage of shares are held by public shareholders?",
+    "answer": " Based on the context provided, the percentage of shares held by Retail Public Shareholders is 8.80%.",
+    "latency_seconds": 156.15,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the context provided, the percentage of shares held by Retail Public Shareholders is 8.80%.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3c87aacca3fc4a018363e5b02cba4445",
+          "text": "Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOS",
+            "chunk_type": "semantic",
+            "chunk_index": 17
+          },
+          "distance": 0.7974610328674316
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_fd08cbacf4f24ec089f0b44852419812",
+          "text": "Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.666297972202301
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_c7c9462a294747c1b949318f5156542a",
+          "text": "Section: CIN\n\nL74900HR1998PLC034721\nStock Ticker\nNSE: TRISHULDYN | BSE: 542189\nType of Entity\nPublic Limited Company (Listed)\nIncorporated On\n14 March 1998\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037\nWebsite\nwww.trishuldynamics.in\nEmail (Corporate)\ncorporate@trishuldynamics.in\nGroup Revenue (FY24)\n₹ 68,400 Crore (~USD 8.2 Billion)\nTotal Employees\n~31,500 (Global, as of Q4 FY2024)\nOwnership Structure\nMixed: NSE/BSE-listed (51% public float) + Aryan Capital Consortium (49%)\n1.2 Mission, Vision & Core Values\nMission\nTo engineer solutions that secure nations, heal lives, and sustain the planet — through relentless innovation, rigorous science, and an unwavering commitment to ethical enterprise. Vision\nBy 2035, Trishul Dynamics Ltd.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6481519341468811
+        }
+      ],
+      "context": "Document 1: Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%\n\nDocument 2: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 3: Section: CIN\n\nL74900HR1998PLC034721\nStock Ticker\nNSE: TRISHULDYN | BSE: 542189\nType of Entity\nPublic Limited Company (Listed)\nIncorporated On\n14 March 1998\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037\nWebsite\nwww.trishuldynamics.in\nEmail (Corporate)\ncorporate@trishuldynamics.in\nGroup Revenue (FY24)\n₹ 68,400 Crore (~USD 8.2 Billion)\nTotal Employees\n~31,500 (Global, as of Q4 FY2024)\nOwnership Structure\nMixed: NSE/BSE-listed (51% public float) + Aryan Capital Consortium (49%)\n1.2 Mission, Vision & Core Values\nMission\nTo engineer solutions that secure nations, heal lives, and sustain the planet — through relentless innovation, rigorous science, and an unwavering commitment to ethical enterprise. Vision\nBy 2035, Trishul Dynamics Ltd.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%\n\nDocument 2: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 3: Section: CIN\n\nL74900HR1998PLC034721\nStock Ticker\nNSE: TRISHULDYN | BSE: 542189\nType of Entity\nPublic Limited Company (Listed)\nIncorporated On\n14 March 1998\nRegistered Office\nTrishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCorporate Office\nTDL Global Centre, Block 12, Aerocity, New Delhi – 110037\nWebsite\nwww.trishuldynamics.in\nEmail (Corporate)\ncorporate@trishuldynamics.in\nGroup Revenue (FY24)\n₹ 68,400 Crore (~USD 8.2 Billion)\nTotal Employees\n~31,500 (Global, as of Q4 FY2024)\nOwnership Structure\nMixed: NSE/BSE-listed (51% public float) + Aryan Capital Consortium (49%)\n1.2 Mission, Vision & Core Values\nMission\nTo engineer solutions that secure nations, heal lives, and sustain the planet — through relentless innovation, rigorous science, and an unwavering commitment to ethical enterprise. Vision\nBy 2035, Trishul Dynamics Ltd.\n\nQuestion: What percentage of shares are held by public shareholders"
+    }
+  },
+  {
+    "id": 9,
+    "question": "What was the IPO price?",
+    "answer": " I apologize for the misunderstanding, but the provided context does not contain information about the price of an iPod. The context only includes financial data about a company, including its revenue, ownership structure, and some key shareholders. There is no mention of an iPod or its price in the context.",
+    "latency_seconds": 50.3,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " I apologize for the misunderstanding, but the provided context does not contain information about the price of an iPod. The context only includes financial data about a company, including its revenue, ownership structure, and some key shareholders. There is no mention of an iPod or its price in the context.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a650b267eb0e4efe85688b19bfda0e05",
+          "text": "Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOTAL",
+            "chunk_type": "semantic",
+            "chunk_index": 18
+          },
+          "distance": 0.5834006071090698
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3c87aacca3fc4a018363e5b02cba4445",
+          "text": "Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOS",
+            "chunk_type": "semantic",
+            "chunk_index": 17
+          },
+          "distance": 0.5091421604156494
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_1a5bc8de64224fff8b61fa5bb3c429ad",
+          "text": "Section: CEO\n\n1959 & Weapons of Mass Destruction Act",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5065186619758606
+        }
+      ],
+      "context": "Document 1: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nDocument 2: Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%\n\nDocument 3: Section: CEO\n\n1959 & Weapons of Mass Destruction Act",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nDocument 2: Section: TOS\n\nof Shares\n% Holding\nAryan Capital Group (Promoter Consortium)\n24,50,00,000\n49.00%\nForeign Institutional Investors (FIIs / FPIs)\n9,20,00,000\n18.40%\nDomestic Mutual Funds\n7,60,00,000\n15.20%\nLIC & Public Sector Insurance\n3,10,00,000\n6.20%\nEmployee Stock Ownership Plan (ESOP) Trust\n1,20,00,000\n2.40%\nRetail Public Shareholders\n4,40,00,000\n8.80%\n\nDocument 3: Section: CEO\n\n1959 & Weapons of Mass Destruction Act\n\nQuestion: What was the ipod price"
+    }
+  },
+  {
+    "id": 10,
+    "question": "How much does the company spend on R&D?",
+    "answer": " Based on the provided context, there is no information about the company's spending on R&D specifically related to the term \"red.\" Therefore, I cannot answer the question accurately with the given context.",
+    "latency_seconds": 142.76,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the provided context, there is no information about the company's spending on R&D specifically related to the term \"red.\" Therefore, I cannot answer the question accurately with the given context.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_34279d881bf04614913eaa223afd5f6f",
+          "text": "Section: CEO\n\nCompensation has three components: Fixed Pay (Base + DA), Variable Pay (10%–40% of CTC depending on grade), and Long-Term Incentives (ESOP for Grade C1 and above). Benefits Summary\nGroup Medical Insurance: Employee + spouse + 2 children + parents; sum insured ₹ 5 Lakh (associates) to ₹ 25 Lakh (senior leadership); top-up available at cost. Life & Personal Accident Insurance: 3× annual CTC (death); 2× CTC (permanent total disability). Provident Fund: 12% employer contribution on basic+DA; 12% employee (mandatory). Gratuity: As per Payment of Gratuity Act, 1972. National Pension System (NPS): Optional; company contributes 3% of basic on opt-in. TDL Academy: Unlimited access to internal learning platform; ₹ 50,000/year external learning budget (Grade B2+). Employee Assistance Programme (EAP): Free, confidential counselling (up to 8 sessions/year) via MINDBRIDGE WELLNESS. Relocation Assistance: Up to ₹ 1,00,000 for intra-city transfer; up to ₹ 2,50,000 for inter-city transfer.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5752779245376587
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_fd08cbacf4f24ec089f0b44852419812",
+          "text": "Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.5896298885345459
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_734ce47d9a2941e38cb77ee4e56af6f3",
+          "text": "Section: CEO\n\n6.2.2 Gifts & Hospitality Thresholds\nCategory\nThreshold\nRequirement\nGift received (non-Government)\n≤ ₹ 2,000\nMay be retained; log in ABAC portal within 5 days\nGift received (Government official)\n₹ 0 (Zero)\nMust be declined; if unavoidable, surrendered to CFO within 24 hours\nHospitality given\n≤ ₹ 5,000/person/event\nManager approval required; business purpose documented\nHospitality received\n≤ ₹ 3,000/event\nDeclare in ABAC portal; no prior approval needed below threshold\nFacilitation payments\nStrictly prohibited\nNo exceptions; report via whistleblower channel immediately\n6.3 Insider Trading Policy\nAs a company listed on NSE and BSE, TDL is required under SEBI (Prohibition of Insider Trading) Regulations, 2015 to maintain strict controls on trading in its securities by persons in possession of Unpublished Price Sensitive Information (UPSI).",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5532165169715881
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\nCompensation has three components: Fixed Pay (Base + DA), Variable Pay (10%–40% of CTC depending on grade), and Long-Term Incentives (ESOP for Grade C1 and above). Benefits Summary\nGroup Medical Insurance: Employee + spouse + 2 children + parents; sum insured ₹ 5 Lakh (associates) to ₹ 25 Lakh (senior leadership); top-up available at cost. Life & Personal Accident Insurance: 3× annual CTC (death); 2× CTC (permanent total disability). Provident Fund: 12% employer contribution on basic+DA; 12% employee (mandatory). Gratuity: As per Payment of Gratuity Act, 1972. National Pension System (NPS): Optional; company contributes 3% of basic on opt-in. TDL Academy: Unlimited access to internal learning platform; ₹ 50,000/year external learning budget (Grade B2+). Employee Assistance Programme (EAP): Free, confidential counselling (up to 8 sessions/year) via MINDBRIDGE WELLNESS. Relocation Assistance: Up to ₹ 1,00,000 for intra-city transfer; up to ₹ 2,50,000 for inter-city transfer.\n\nDocument 2: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 3: Section: CEO\n\n6.2.2 Gifts & Hospitality Thresholds\nCategory\nThreshold\nRequirement\nGift received (non-Government)\n≤ ₹ 2,000\nMay be retained; log in ABAC portal within 5 days\nGift received (Government official)\n₹ 0 (Zero)\nMust be declined; if unavoidable, surrendered to CFO within 24 hours\nHospitality given\n≤ ₹ 5,000/person/event\nManager approval required; business purpose documented\nHospitality received\n≤ ₹ 3,000/event\nDeclare in ABAC portal; no prior approval needed below threshold\nFacilitation payments\nStrictly prohibited\nNo exceptions; report via whistleblower channel immediately\n6.3 Insider Trading Policy\nAs a company listed on NSE and BSE, TDL is required under SEBI (Prohibition of Insider Trading) Regulations, 2015 to maintain strict controls on trading in its securities by persons in possession of Unpublished Price Sensitive Information (UPSI).",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\nCompensation has three components: Fixed Pay (Base + DA), Variable Pay (10%–40% of CTC depending on grade), and Long-Term Incentives (ESOP for Grade C1 and above). Benefits Summary\nGroup Medical Insurance: Employee + spouse + 2 children + parents; sum insured ₹ 5 Lakh (associates) to ₹ 25 Lakh (senior leadership); top-up available at cost. Life & Personal Accident Insurance: 3× annual CTC (death); 2× CTC (permanent total disability). Provident Fund: 12% employer contribution on basic+DA; 12% employee (mandatory). Gratuity: As per Payment of Gratuity Act, 1972. National Pension System (NPS): Optional; company contributes 3% of basic on opt-in. TDL Academy: Unlimited access to internal learning platform; ₹ 50,000/year external learning budget (Grade B2+). Employee Assistance Programme (EAP): Free, confidential counselling (up to 8 sessions/year) via MINDBRIDGE WELLNESS. Relocation Assistance: Up to ₹ 1,00,000 for intra-city transfer; up to ₹ 2,50,000 for inter-city transfer.\n\nDocument 2: Section: EBITDA\n\n₹ 14,900 Crore (EBITDA Margin: 21.8%)\nPAT (Net Profit)\n₹ 8,640 Crore (PAT Margin: 12.6%)\nEPS (Diluted)\n₹ 172.8 per share\nDividend Declared\n₹ 22 per share (FY2024); payout ratio 12.7%\nMarket Capitalisation\n~₹ 1,85,000 Crore (as of 31 March 2024)\nDebt-to-Equity Ratio\n0.38x\nReturn on Equity (RoE)\n18.4%\nR&D Expenditure\n₹ 5,100 Crore (7.5% of consolidated revenue)\nOrder Book (TADS)\n₹ 1,12,000 Crore (5-year forward)\n12.3 Key Risks Disclosed to Investors\nRegulatory Risk: TDL operates in heavily regulated industries (defence, biotech, space). Adverse regulatory decisions, license revocations, or policy changes could materially impact operations. Concentration Risk: ~51% of group revenue originates from Indian government defence contracts (primarily through TADS). Any slowdown in MoD capital expenditure presents material risk. R&D Failure Risk: TBG's GENOVA-3 gene therapy programme and TCH's solid-state battery development are subject to clinical and technical failure risk.\n\nDocument 3: Section: CEO\n\n6.2.2 Gifts & Hospitality Thresholds\nCategory\nThreshold\nRequirement\nGift received (non-Government)\n≤ ₹ 2,000\nMay be retained; log in ABAC portal within 5 days\nGift received (Government official)\n₹ 0 (Zero)\nMust be declined; if unavoidable, surrendered to CFO within 24 hours\nHospitality given\n≤ ₹ 5,000/person/event\nManager approval required; business purpose documented\nHospitality received\n≤ ₹ 3,000/event\nDeclare in ABAC portal; no prior approval needed below threshold\nFacilitation payments\nStrictly prohibited\nNo exceptions; report via whistleblower channel immediately\n6.3 Insider Trading Policy\nAs a company listed on NSE and BSE, TDL is required under SEBI (Prohibition of Insider Trading) Regulations, 2015 to maintain strict controls on trading in its securities by persons in possession of Unpublished Price Sensitive Information (UPSI).\n\nQuestion: How much does the company spend on red"
+    }
+  }
+]

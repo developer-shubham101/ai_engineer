@@ -424,7 +424,7 @@ class DocumentManager:
         """
 
         # NEW DEFAULT PATH: data/companyData
-        default_path = settings.TRAINING_DATA_DIR / "cleaned" / "company"
+        default_path = settings.TRAINING_DATA_DIR / "cleaned" / "TrishulDynamics"
         path = Path(file_path) if file_path else default_path
         logger.info("looking for path for data %s", path)
         if not path.exists():

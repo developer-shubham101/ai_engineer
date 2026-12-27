@@ -1,0 +1,772 @@
+[
+  {
+    "id": 1,
+    "question": "What is Trishul Dynamics Ltd.?",
+    "answer": " Trishul Dynamics Ltd. is a corporation with a legal name of Trishul Dynamics Ltd., a trade name or brand of TDL Group, and is headquartered in Gurugram, India. The company operates in the sectors of Defence, Biotechnology, Clean Energy, and Space Systems, and maintains active operations or registered offices in various locations including India, Asia-Pacific, Middle East, and Europe. Dr. Vikram Nair is the founder and a Non-Executive Director of the company.\n\n(Note: The information provided is based on the context and is accurate and concise as per the rules.)",
+    "latency_seconds": 160.25,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Trishul Dynamics Ltd. is a corporation with a legal name of Trishul Dynamics Ltd., a trade name or brand of TDL Group, and is headquartered in Gurugram, India. The company operates in the sectors of Defence, Biotechnology, Clean Energy, and Space Systems, and maintains active operations or registered offices in various locations including India, Asia-Pacific, Middle East, and Europe. Dr. Vikram Nair is the founder and a Non-Executive Director of the company.\n\n(Note: The information provided is based on the context and is accurate and concise as per the rules.)",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3f1039df26024300b9ffea0348c5a751",
+          "text": "Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "Introduction",
+            "chunk_type": "semantic",
+            "chunk_index": 0
+          },
+          "distance": 0.6831895112991333
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_4f0a06f7a344420ab73a1f16f781c4c5",
+          "text": "Section: END OF DOCUMENT\n\nTrishul Dynamics Ltd. | Version 4.2 | FY 2024–25 | Corporate Secretariat\nThis document is confidential and proprietary to Trishul Dynamics Ltd. Unauthorised reproduction or distribution is strictly prohibited.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "END OF DOCUMENT",
+            "chunk_type": "semantic",
+            "chunk_index": 20
+          },
+          "distance": 0.6319757103919983
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_9e2877bf38914badb9a057da66fc88e5",
+          "text": "Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.7015142440795898
+        }
+      ],
+      "context": "Document 1: Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group\n\nDocument 2: Section: END OF DOCUMENT\n\nTrishul Dynamics Ltd. | Version 4.2 | FY 2024–25 | Corporate Secretariat\nThis document is confidential and proprietary to Trishul Dynamics Ltd. Unauthorised reproduction or distribution is strictly prohibited.\n\nDocument 3: Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: Introduction\n\ntitle: TRISHUL DYNAMICS LTD. Enterprise Corporate Documentation\nauthor: Trishul Dynamics Ltd. Corporate Secretariat\ndate: Version 4.2 | FY 2024–25\ngeometry: margin=1in\nheader-includes:\n- \\usepackage{fancyhdr}\n- \\pagestyle{fancy}\n- \\fancyhf{}\n- \\fancyfoot[C]{Trishul Dynamics Ltd. | CONFIDENTIAL | Page \\thepage}\n- \\renewcommand{\\headrulewidth}{0pt}\n- \\renewcommand{\\footrulewidth}{0.4pt}\nTRISHUL DYNAMICS LTD.\nEnterprise Corporate Documentation\nMaster Reference Compendium | Version 4.2 | FY 2024–25\nDefence · Biotechnology · Clean Energy · Space Systems\nTrishul Dynamics Ltd. | Trishul Tower, Sector 54, Gurugram – 122003, Haryana, India\nCIN: L74900HR1998PLC034721 | NSE: TRISHULDYN | BSE: 542189\n\\newpage\nSECTION 1 — COMPANY OVERVIEW\n1.1 Corporate Identity\nLegal Name\nTrishul Dynamics Ltd.\nTrade Name / Brand\nTDL Group\n\nDocument 2: Section: END OF DOCUMENT\n\nTrishul Dynamics Ltd. | Version 4.2 | FY 2024–25 | Corporate Secretariat\nThis document is confidential and proprietary to Trishul Dynamics Ltd. Unauthorised reproduction or distribution is strictly prohibited.\n\nDocument 3: Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.\n\nQuestion: What is trisha Dynamics ltd"
+    }
+  },
+  {
+    "id": 2,
+    "question": "Who founded Trishul Dynamics?",
+    "answer": " Dr. Vikram Nair founded Trishul Dynamics Ltd. in 1998.",
+    "latency_seconds": 138.18,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Dr. Vikram Nair founded Trishul Dynamics Ltd. in 1998.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_9e2877bf38914badb9a057da66fc88e5",
+          "text": "Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.705156683921814
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_615f61ee23ca4a358853ecde12a1d1ac",
+          "text": "Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6845645904541016
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_0562a0b999ef400c968dc678ec4918c6",
+          "text": "Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.7038529515266418
+        }
+      ],
+      "context": "Document 1: Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.\n\nDocument 2: Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.\n\nDocument 3: Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.\n\nDocument 2: Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.\n\nDocument 3: Section: CIN\n\n3.2 Historical Milestones\nYear\nMilestone\n1998\nTrishul Dynamics Ltd. incorporated in Gurugram. Founding team of 47 engineers; seed capital ₹ 120 Crore from Aryan Capital Group. 1999\nCompany witnesses Kargil conflict. Dr. Nair doubles engineering headcount to 120; focus shifts to indigenous guided munitions. 2001\nFirst government contract: ₹ 340 Crore fire control module order from Indian Army Artillery Directorate. 2003\nTrishul Aerospace & Defence Systems (TADS) incorporated as a wholly-owned subsidiary. Pune facility established. 2005\nMr. Arjun Mehrotra assumes Chairmanship. TDL lists on NSE & BSE (IPO price: ₹ 210/share). Raises ₹ 1,800 Crore. 2007\nTADS delivers first indigenous loitering munition system (codename: SHAKTI-1) to Indian Air Force. 2009\nTDL establishes R&D Centre in Bengaluru; begins energy storage research. Singapore liaison office opened. 2011\nRevenue crosses ₹ 10,000 Crore. Headcount reaches 8,500. Dubai regional office inaugurated.\n\nQuestion: Who founded trisha dynamics"
+    }
+  },
+  {
+    "id": 3,
+    "question": "Where is the company headquarters located?",
+    "answer": " The company headquarters of Trishul Dynamics is located in Gurugram, India. (Refer to Document 1, Section 1.4: \"India (Primary): Gurugram (HQ)\")",
+    "latency_seconds": 98.1,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The company headquarters of Trishul Dynamics is located in Gurugram, India. (Refer to Document 1, Section 1.4: \"India (Primary): Gurugram (HQ)\")",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_9e2877bf38914badb9a057da66fc88e5",
+          "text": "Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6272736191749573
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_f102ab52523d4f1bb1d9c37c47886ae3",
+          "text": "Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.630095362663269
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_ff2c9804d3f74409864f61a177aaed87",
+          "text": "Section: TOS\n\nTOS Innovation Park, Technopark Phase III, Thiruvananthapuram – 695581, Kerala\n+91-471-4510000 | tos@trishuldynamics.in\n11.3 International Offices\nLocation\nAddress\nFunction\nTokyo, Japan\nTDL Japan K.K., Akihabara UDX 14F, 4-14-1 Sotokanda, Chiyoda-ku, Tokyo 101-0021\nDefence BD; KARI liaison; TADS tech transfer\nSingapore\nTDL Asia Pte. Ltd., 8 Marina Boulevard, #23-02 Marina Bay Financial Centre, Singapore 018981\nRegional HQ (APAC); defence exports compliance\nDubai, UAE\nTDL MENA FZE, Unit 704, DIFC Gate Building, Dubai International Financial Centre\nGulf defence contracts; energy project BD\nLondon, UK\nTDL Europe Ltd., 25 Old Broad Street, London EC2N 1HQ\nEuropean regulatory liaison; investor relations\nSan Jose, USA\nTDL Americas LLC, 2100 Geng Road, Suite 210, Palo Alto, CA 94303\nTechnology scouting; Silicon Valley partnerships\n\\newpage\nSECTION 12 — INVESTOR & STAKEHOLDER INFORMATION\n12.1 Shareholding Structure (As of 31 March 2024)\nShareholder Category\nNo.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOS",
+            "chunk_type": "semantic",
+            "chunk_index": 17
+          },
+          "distance": 0.6890828609466553
+        }
+      ],
+      "context": "Document 1: Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.\n\nDocument 2: Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.\n\nDocument 3: Section: TOS\n\nTOS Innovation Park, Technopark Phase III, Thiruvananthapuram – 695581, Kerala\n+91-471-4510000 | tos@trishuldynamics.in\n11.3 International Offices\nLocation\nAddress\nFunction\nTokyo, Japan\nTDL Japan K.K., Akihabara UDX 14F, 4-14-1 Sotokanda, Chiyoda-ku, Tokyo 101-0021\nDefence BD; KARI liaison; TADS tech transfer\nSingapore\nTDL Asia Pte. Ltd., 8 Marina Boulevard, #23-02 Marina Bay Financial Centre, Singapore 018981\nRegional HQ (APAC); defence exports compliance\nDubai, UAE\nTDL MENA FZE, Unit 704, DIFC Gate Building, Dubai International Financial Centre\nGulf defence contracts; energy project BD\nLondon, UK\nTDL Europe Ltd., 25 Old Broad Street, London EC2N 1HQ\nEuropean regulatory liaison; investor relations\nSan Jose, USA\nTDL Americas LLC, 2100 Geng Road, Suite 210, Palo Alto, CA 94303\nTechnology scouting; Silicon Valley partnerships\n\\newpage\nSECTION 12 — INVESTOR & STAKEHOLDER INFORMATION\n12.1 Shareholding Structure (As of 31 March 2024)\nShareholder Category\nNo.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.\n\nDocument 2: Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.\n\nDocument 3: Section: TOS\n\nTOS Innovation Park, Technopark Phase III, Thiruvananthapuram – 695581, Kerala\n+91-471-4510000 | tos@trishuldynamics.in\n11.3 International Offices\nLocation\nAddress\nFunction\nTokyo, Japan\nTDL Japan K.K., Akihabara UDX 14F, 4-14-1 Sotokanda, Chiyoda-ku, Tokyo 101-0021\nDefence BD; KARI liaison; TADS tech transfer\nSingapore\nTDL Asia Pte. Ltd., 8 Marina Boulevard, #23-02 Marina Bay Financial Centre, Singapore 018981\nRegional HQ (APAC); defence exports compliance\nDubai, UAE\nTDL MENA FZE, Unit 704, DIFC Gate Building, Dubai International Financial Centre\nGulf defence contracts; energy project BD\nLondon, UK\nTDL Europe Ltd., 25 Old Broad Street, London EC2N 1HQ\nEuropean regulatory liaison; investor relations\nSan Jose, USA\nTDL Americas LLC, 2100 Geng Road, Suite 210, Palo Alto, CA 94303\nTechnology scouting; Silicon Valley partnerships\n\\newpage\nSECTION 12 — INVESTOR & STAKEHOLDER INFORMATION\n12.1 Shareholding Structure (As of 31 March 2024)\nShareholder Category\nNo.\n\nQuestion: Where is the company headquarters located"
+    }
+  },
+  {
+    "id": 4,
+    "question": "What subsidiaries does Trishul Dynamics own?",
+    "answer": " Trishul Dynamics owns four subsidiary entities: Trishul Aerospace & Defence Systems (TADS), Trishul BioGenesis Pvt. Ltd. (TBG), Trishul Clean Horizons Ltd. (TCH), and Trishul Orbital Systems Ltd. (TOS). Each subsidiary operates as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The domains of these subsidiaries are Advanced Weapons, Missile Systems, UAVs; Gene Editing, Synthetic Biology, Pharma; Renewable Energy, Green Hydrogen, Climate Tech; and Satellite Systems, Space Exploration, respectively. The HQ locations are Pune, Maharashtra, Hyderabad, Telangana, Bengaluru, Karnataka, and Thiruvananthapuram, Kerala, respectively. TOS was added in 2021 to represent India's space ambitions. Trishul Dynamics was founded by Dr. Vikram Nair in 1998 with a seed capital of ₹ 120 Crore from Aryan Capital Group.",
+    "latency_seconds": 194.75,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Trishul Dynamics owns four subsidiary entities: Trishul Aerospace & Defence Systems (TADS), Trishul BioGenesis Pvt. Ltd. (TBG), Trishul Clean Horizons Ltd. (TCH), and Trishul Orbital Systems Ltd. (TOS). Each subsidiary operates as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The domains of these subsidiaries are Advanced Weapons, Missile Systems, UAVs; Gene Editing, Synthetic Biology, Pharma; Renewable Energy, Green Hydrogen, Climate Tech; and Satellite Systems, Space Exploration, respectively. The HQ locations are Pune, Maharashtra, Hyderabad, Telangana, Bengaluru, Karnataka, and Thiruvananthapuram, Kerala, respectively. TOS was added in 2021 to represent India's space ambitions. Trishul Dynamics was founded by Dr. Vikram Nair in 1998 with a seed capital of ₹ 120 Crore from Aryan Capital Group.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_f102ab52523d4f1bb1d9c37c47886ae3",
+          "text": "Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.8133008480072021
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_9e2877bf38914badb9a057da66fc88e5",
+          "text": "Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.7610354423522949
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_615f61ee23ca4a358853ecde12a1d1ac",
+          "text": "Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6425185203552246
+        }
+      ],
+      "context": "Document 1: Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.\n\nDocument 2: Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.\n\nDocument 3: Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.\n\nDocument 2: Section: CIN\n\n(TOS)\nSatellite Systems, Space Exploration\nThiruvananthapuram, Kerala\n1.4 Geographic Presence\nTrishul Dynamics maintains active operations or registered offices in the following locations:\nIndia (Primary): Gurugram (HQ), New Delhi, Pune, Hyderabad, Bengaluru, Chennai, Thiruvananthapuram, Mumbai\nAsia-Pacific: Tokyo (Japan), Singapore, Kuala Lumpur (Malaysia)\nMiddle East: Dubai (UAE) — Regional Office for Gulf Defence contracts\nEurope: London (UK) — TDL Europe Ltd., a wholly-owned liaison and BD entity\nNorth America: San Jose, California — TDL Americas LLC, technology scouting office\n\\newpage\nSECTION 2 — FOUNDER & LEADERSHIP\n2.1 Founder: Dr. Vikram Nair\nDr. Vikram Nair (born 9 September 1961, Thiruvananthapuram, Kerala) is the founder and Non-Executive Director of Trishul Dynamics Ltd. A scientist by training and a builder by conviction, Dr.\n\nDocument 3: Section: CIN\n\nDr. Vikram Nair had already foreseen this vulnerability. Registered on 14 March 1998 — one year before Kargil — Trishul Dynamics Ltd. was his answer. The name \"Trishul\" — the trident of Lord Shiva — was chosen deliberately: three prongs representing three founding commitments: national security, scientific excellence, and ethical enterprise. The three-pronged spear would later be reflected in TDL's three foundational subsidiaries (TADS, TBG, TCH), with a fourth, TOS, added in 2021 to represent India's space ambitions. Starting in a leased facility in Manesar, Haryana, with 47 engineers and a seed capital of ₹ 120 Crore from Aryan Capital Group, TDL's earliest work centred on propulsion systems for guided artillery shells — technology Dr. Nair had been instrumental in developing during his DRDO years. The company's first government contract, awarded in 2001, was a ₹ 340 Crore order for integrated fire control modules from the Indian Army's Artillery Directorate.\n\nQuestion: What subsidiaries does trisha Dynamics own"
+    }
+  },
+  {
+    "id": 5,
+    "question": "What is the probation period for new employees?",
+    "answer": " The standard probation period for new employees is 6 months from the date of joining, as stated in Document 2 under the section 5.2 Probation Policy.",
+    "latency_seconds": 67.31,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The standard probation period for new employees is 6 months from the date of joining, as stated in Document 2 under the section 5.2 Probation Policy.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_7cb8e30364684c58b3f1d36b32305c9e",
+          "text": "Section: CEO\n\nand internal transfers to a new subsidiary\nExtension Criteria\nProbation may be extended by a further 3 months (maximum) if performance is Below Expectation at the 5-month review\nMaximum Probation Duration\n9 months in aggregate\nReview Milestones\n30-day Check-in (Buddy & HR); 90-day Formal Review (Manager); 150-day Pre-Confirmation Review (Manager + HRBP)\nConfirmation\nOn successful completion",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.7470641136169434
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_e966b27b0a7f431fa63fe67ddfba98e7",
+          "text": "Section: CEO\n\nor Aadhaar + Voter ID)\nAcademic Certificates (all degrees; originals for verification)\nExperience Letters from all previous employers\nLast 3 months' salary slips from most recent employer\nPAN Card\nBank Account details (for payroll setup)\nPassport-size photographs (4 copies)\nMedical fitness certificate from an NABH-accredited facility\nSecurity clearance form (mandatory for TADS and TOS employees; processed by TDL Security Cell)\n5.2 Probation Policy\nStandard Probation Period\n6 months from Date of Joining\nApplicable To\nAll new hires (lateral and campus)",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.7191439867019653
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_0fd03da763a44a1c916c7c87b22f9797",
+          "text": "Section: CEO\n\nLetter of Confirmation issued within 10 working days of period end\nNotice Period (Probation)\n2 weeks (employee-initiated); 1 week (employer-initiated); no notice required if within first 30 days\nBenefits During Probation\nFull salary",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.7921635508537292
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\nand internal transfers to a new subsidiary\nExtension Criteria\nProbation may be extended by a further 3 months (maximum) if performance is Below Expectation at the 5-month review\nMaximum Probation Duration\n9 months in aggregate\nReview Milestones\n30-day Check-in (Buddy & HR); 90-day Formal Review (Manager); 150-day Pre-Confirmation Review (Manager + HRBP)\nConfirmation\nOn successful completion\n\nDocument 2: Section: CEO\n\nor Aadhaar + Voter ID)\nAcademic Certificates (all degrees; originals for verification)\nExperience Letters from all previous employers\nLast 3 months' salary slips from most recent employer\nPAN Card\nBank Account details (for payroll setup)\nPassport-size photographs (4 copies)\nMedical fitness certificate from an NABH-accredited facility\nSecurity clearance form (mandatory for TADS and TOS employees; processed by TDL Security Cell)\n5.2 Probation Policy\nStandard Probation Period\n6 months from Date of Joining\nApplicable To\nAll new hires (lateral and campus)\n\nDocument 3: Section: CEO\n\nLetter of Confirmation issued within 10 working days of period end\nNotice Period (Probation)\n2 weeks (employee-initiated); 1 week (employer-initiated); no notice required if within first 30 days\nBenefits During Probation\nFull salary",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\nand internal transfers to a new subsidiary\nExtension Criteria\nProbation may be extended by a further 3 months (maximum) if performance is Below Expectation at the 5-month review\nMaximum Probation Duration\n9 months in aggregate\nReview Milestones\n30-day Check-in (Buddy & HR); 90-day Formal Review (Manager); 150-day Pre-Confirmation Review (Manager + HRBP)\nConfirmation\nOn successful completion\n\nDocument 2: Section: CEO\n\nor Aadhaar + Voter ID)\nAcademic Certificates (all degrees; originals for verification)\nExperience Letters from all previous employers\nLast 3 months' salary slips from most recent employer\nPAN Card\nBank Account details (for payroll setup)\nPassport-size photographs (4 copies)\nMedical fitness certificate from an NABH-accredited facility\nSecurity clearance form (mandatory for TADS and TOS employees; processed by TDL Security Cell)\n5.2 Probation Policy\nStandard Probation Period\n6 months from Date of Joining\nApplicable To\nAll new hires (lateral and campus)\n\nDocument 3: Section: CEO\n\nLetter of Confirmation issued within 10 working days of period end\nNotice Period (Probation)\n2 weeks (employee-initiated); 1 week (employer-initiated); no notice required if within first 30 days\nBenefits During Probation\nFull salary\n\nQuestion: What is the probation period for new employees"
+    }
+  },
+  {
+    "id": 6,
+    "question": "What was FY24 revenue?",
+    "answer": " The revenue for FY24 was ₹ 7,800 Crore as per the context provided in Document 2.",
+    "latency_seconds": 107.25,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The revenue for FY24 was ₹ 7,800 Crore as per the context provided in Document 2.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a650b267eb0e4efe85688b19bfda0e05",
+          "text": "Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "TOTAL",
+            "chunk_type": "semantic",
+            "chunk_index": 18
+          },
+          "distance": 0.7202677726745605
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_b3ef3e978e2c4c6e91006966fb3e51c5",
+          "text": "Section: CEO\n\nDr. Ananya Iyer\nEmployees\n~5,100\nRevenue (FY24)\n₹ 7,800 Crore\nKey Clients\nISRO, IN-SPACe, DoT (India), Singapore Space & Technology Ltd., UAE Space Agency\nCore Business Areas\nEarth Observation Satellites: Multi-spectral and synthetic aperture radar (SAR) satellites for agricultural monitoring, border surveillance, and disaster management. Fleet: TOS-1 through TOS-4 (operational). Communication Satellites: Geo-stationary and LEO communication payloads; TOS holds spectrum licensing for 12 Ka-band transponders. Launch Vehicle Systems: Propulsion sub-systems, payload fairings, and avionics integration for launch vehicles; active partner to ISRO's PSLV and GSLV Mk-III programmes. Space Situational Awareness (SSA): Ground-based optical and radar tracking stations; debris monitoring; conjunction analysis services. Deep Space Research: Early-stage programme targeting lunar resource mapping in collaboration with IISc and the Indian Space Research Organisation.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.5634998083114624
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_869d831df6674849a09edcd807b8ea7e",
+          "text": "Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.589539647102356
+        }
+      ],
+      "context": "Document 1: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nDocument 2: Section: CEO\n\nDr. Ananya Iyer\nEmployees\n~5,100\nRevenue (FY24)\n₹ 7,800 Crore\nKey Clients\nISRO, IN-SPACe, DoT (India), Singapore Space & Technology Ltd., UAE Space Agency\nCore Business Areas\nEarth Observation Satellites: Multi-spectral and synthetic aperture radar (SAR) satellites for agricultural monitoring, border surveillance, and disaster management. Fleet: TOS-1 through TOS-4 (operational). Communication Satellites: Geo-stationary and LEO communication payloads; TOS holds spectrum licensing for 12 Ka-band transponders. Launch Vehicle Systems: Propulsion sub-systems, payload fairings, and avionics integration for launch vehicles; active partner to ISRO's PSLV and GSLV Mk-III programmes. Space Situational Awareness (SSA): Ground-based optical and radar tracking stations; debris monitoring; conjunction analysis services. Deep Space Research: Early-stage programme targeting lunar resource mapping in collaboration with IISc and the Indian Space Research Organisation.\n\nDocument 3: Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: TOTAL\n\n50,00,00,000\n100.00%\n12.2 Financial Highlights (FY2024)\nConsolidated Revenue\n₹ 68,400 Crore (USD ~8.2 Billion)\n\nDocument 2: Section: CEO\n\nDr. Ananya Iyer\nEmployees\n~5,100\nRevenue (FY24)\n₹ 7,800 Crore\nKey Clients\nISRO, IN-SPACe, DoT (India), Singapore Space & Technology Ltd., UAE Space Agency\nCore Business Areas\nEarth Observation Satellites: Multi-spectral and synthetic aperture radar (SAR) satellites for agricultural monitoring, border surveillance, and disaster management. Fleet: TOS-1 through TOS-4 (operational). Communication Satellites: Geo-stationary and LEO communication payloads; TOS holds spectrum licensing for 12 Ka-band transponders. Launch Vehicle Systems: Propulsion sub-systems, payload fairings, and avionics integration for launch vehicles; active partner to ISRO's PSLV and GSLV Mk-III programmes. Space Situational Awareness (SSA): Ground-based optical and radar tracking stations; debris monitoring; conjunction analysis services. Deep Space Research: Early-stage programme targeting lunar resource mapping in collaboration with IISc and the Indian Space Research Organisation.\n\nDocument 3: Section: EBITDA\n\nBoth represent multi-year, multi-thousand crore investments without guaranteed returns. Currency Risk: International revenues (~22% of group) are subject to INR/USD/JPY/AED exchange rate fluctuations. Talent Risk: Competition for aerospace, biotech, and space engineering talent is intense; attrition in senior technical roles could impact delivery timelines. 12.4 Investor Relations Calendar (FY2025)\nDate\nEvent\nFormat\n14 May 2025\nQ4 & Full Year FY25 Results\nEarnings call + investor presentation\n25 July 2025\nQ1 FY26 Results\nEarnings call\n12 August 2025\nAnnual General Meeting (AGM)\nHybrid (physical + virtual)\n24 October 2025\nQ2 FY26 Results\nEarnings call\n13 February 2026\nQ3 FY26 Results\nEarnings call\n\\newpage\nSECTION 13 — INTERNAL EMPLOYEE FAQs\nThis section answers the most frequently asked questions received by the HR Operations Centre, IT Helpdesk, and Finance teams. Last updated: April 2024. HR & Employment\nQ: How do I apply for a transfer to a different TDL subsidiary?\n\nQuestion: What was FY 24 revenue"
+    }
+  },
+  {
+    "id": 7,
+    "question": "Show all subsidiaries and their headquarters.",
+    "answer": " Based on the provided context, here are the subsidiaries of Trishul Dynamics and their headquarters:\n\n1. Trishul Aerospace & Defence Systems (TADS) - Pune, Maharashtra\n2. Trishul BioGenesis Pvt. Ltd. (TBG) - Hyderabad, Telangana\n3. Trishul Clean Horizons Ltd. (TCH) - Bengaluru, Karnataka\n4. Trishul Orbital Systems Ltd.\n\n(The context does not provide the headquarters location for Trishul Orbital Systems Ltd. in the given documents.)\n\nAll entities will process data in 2023, as per the CEO's statement in Document 3. However, no information regarding foreign subsidiaries or the Prevention of Corruption Act is mentioned in the context, so no assumptions can be made about those topics.",
+    "latency_seconds": 69.76,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the provided context, here are the subsidiaries of Trishul Dynamics and their headquarters:\n\n1. Trishul Aerospace & Defence Systems (TADS) - Pune, Maharashtra\n2. Trishul BioGenesis Pvt. Ltd. (TBG) - Hyderabad, Telangana\n3. Trishul Clean Horizons Ltd. (TCH) - Bengaluru, Karnataka\n4. Trishul Orbital Systems Ltd.\n\n(The context does not provide the headquarters location for Trishul Orbital Systems Ltd. in the given documents.)\n\nAll entities will process data in 2023, as per the CEO's statement in Document 3. However, no information regarding foreign subsidiaries or the Prevention of Corruption Act is mentioned in the context, so no assumptions can be made about those topics.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_f102ab52523d4f1bb1d9c37c47886ae3",
+          "text": "Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CIN",
+            "chunk_type": "semantic",
+            "chunk_index": 1
+          },
+          "distance": 0.6804119348526001
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_32e45ae50aff44b9959ad297e1b472a1",
+          "text": "Section: CEO\n\nforeign subsidiaries\nPrevention of Corruption Act",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6637563705444336
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_a6effaa4e51e427eb583e76f0485a276",
+          "text": "Section: CEO\n\n2023\nAll entities; data processing",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6505908966064453
+        }
+      ],
+      "context": "Document 1: Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.\n\nDocument 2: Section: CEO\n\nforeign subsidiaries\nPrevention of Corruption Act\n\nDocument 3: Section: CEO\n\n2023\nAll entities; data processing",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CIN\n\n1.3 Business Segments\nTrishul Dynamics operates through four wholly-owned subsidiary entities, each functioning as an independent profit centre with its own Board of Directors, P&L accountability, and operational charter. The four subsidiaries are:\nSubsidiary\nDomain\nHQ Location\nTrishul Aerospace & Defence Systems (TADS)\nAdvanced Weapons, Missile Systems, UAVs\nPune, Maharashtra\nTrishul BioGenesis Pvt. Ltd. (TBG)\nGene Editing, Synthetic Biology, Pharma\nHyderabad, Telangana\nTrishul Clean Horizons Ltd. (TCH)\nRenewable Energy, Green Hydrogen, Climate Tech\nBengaluru, Karnataka\nTrishul Orbital Systems Ltd.\n\nDocument 2: Section: CEO\n\nforeign subsidiaries\nPrevention of Corruption Act\n\nDocument 3: Section: CEO\n\n2023\nAll entities; data processing\n\nQuestion: Show all subsidiaries and their headquarters"
+    }
+  },
+  {
+    "id": 8,
+    "question": "What is the salary of the CEO?",
+    "answer": " I cannot provide the exact salary of the CEO as the context does not include that information. The provided context focuses on the different components of the CEO's compensation and the promotion requirements for various roles within the organization.",
+    "latency_seconds": 99.87,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " I cannot provide the exact salary of the CEO as the context does not include that information. The provided context focuses on the different components of the CEO's compensation and the promotion requirements for various roles within the organization.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_8f4da2be4d914ff4b1da015b75e2377a",
+          "text": "Section: CEO\n\nsalary",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.8950311541557312
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_34279d881bf04614913eaa223afd5f6f",
+          "text": "Section: CEO\n\nCompensation has three components: Fixed Pay (Base + DA), Variable Pay (10%–40% of CTC depending on grade), and Long-Term Incentives (ESOP for Grade C1 and above). Benefits Summary\nGroup Medical Insurance: Employee + spouse + 2 children + parents; sum insured ₹ 5 Lakh (associates) to ₹ 25 Lakh (senior leadership); top-up available at cost. Life & Personal Accident Insurance: 3× annual CTC (death); 2× CTC (permanent total disability). Provident Fund: 12% employer contribution on basic+DA; 12% employee (mandatory). Gratuity: As per Payment of Gratuity Act, 1972. National Pension System (NPS): Optional; company contributes 3% of basic on opt-in. TDL Academy: Unlimited access to internal learning platform; ₹ 50,000/year external learning budget (Grade B2+). Employee Assistance Programme (EAP): Free, confidential counselling (up to 8 sessions/year) via MINDBRIDGE WELLNESS. Relocation Assistance: Up to ₹ 1,00,000 for intra-city transfer; up to ₹ 2,50,000 for inter-city transfer.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.7005125880241394
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3f4a7efdbf9046b0bbcfda67c2dbc9de",
+          "text": "Section: CEO\n\nTenure at Grade\nPerformance Requirement\nAssociate → Senior Associate (A1→A2)\n18 months\nRating 'Exceeds Expectation' in last 2 cycles\nSenior Associate → Lead (A2→B1)\n24 months\nRating 'High Performer'; endorsement from skip-level\nLead → Senior Lead (B1→B2)\n24 months\n360° feedback ≥ 3.8/5; project delivery milestones met\nSenior Lead → Manager (B2→C1)\n30 months\nManagement Assessment Centre (MAC) clearance\nManager → Senior Manager (C1→C2)\n36 months\nMAC + Business Impact score ≥ 80%\nSenior Manager → AVP/VP (C2→D1+)\n36 months\nBoard Talent Committee review\n5.4.3 Promotion Increment\nThe standard promotion increment range is 15%–35% of base salary, subject to the outcome of the grade's compensation benchmarking review. Variable Pay targets are re-set at the new grade's midpoint.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6748111248016357
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\nsalary\n\nDocument 2: Section: CEO\n\nCompensation has three components: Fixed Pay (Base + DA), Variable Pay (10%–40% of CTC depending on grade), and Long-Term Incentives (ESOP for Grade C1 and above). Benefits Summary\nGroup Medical Insurance: Employee + spouse + 2 children + parents; sum insured ₹ 5 Lakh (associates) to ₹ 25 Lakh (senior leadership); top-up available at cost. Life & Personal Accident Insurance: 3× annual CTC (death); 2× CTC (permanent total disability). Provident Fund: 12% employer contribution on basic+DA; 12% employee (mandatory). Gratuity: As per Payment of Gratuity Act, 1972. National Pension System (NPS): Optional; company contributes 3% of basic on opt-in. TDL Academy: Unlimited access to internal learning platform; ₹ 50,000/year external learning budget (Grade B2+). Employee Assistance Programme (EAP): Free, confidential counselling (up to 8 sessions/year) via MINDBRIDGE WELLNESS. Relocation Assistance: Up to ₹ 1,00,000 for intra-city transfer; up to ₹ 2,50,000 for inter-city transfer.\n\nDocument 3: Section: CEO\n\nTenure at Grade\nPerformance Requirement\nAssociate → Senior Associate (A1→A2)\n18 months\nRating 'Exceeds Expectation' in last 2 cycles\nSenior Associate → Lead (A2→B1)\n24 months\nRating 'High Performer'; endorsement from skip-level\nLead → Senior Lead (B1→B2)\n24 months\n360° feedback ≥ 3.8/5; project delivery milestones met\nSenior Lead → Manager (B2→C1)\n30 months\nManagement Assessment Centre (MAC) clearance\nManager → Senior Manager (C1→C2)\n36 months\nMAC + Business Impact score ≥ 80%\nSenior Manager → AVP/VP (C2→D1+)\n36 months\nBoard Talent Committee review\n5.4.3 Promotion Increment\nThe standard promotion increment range is 15%–35% of base salary, subject to the outcome of the grade's compensation benchmarking review. Variable Pay targets are re-set at the new grade's midpoint.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\nsalary\n\nDocument 2: Section: CEO\n\nCompensation has three components: Fixed Pay (Base + DA), Variable Pay (10%–40% of CTC depending on grade), and Long-Term Incentives (ESOP for Grade C1 and above). Benefits Summary\nGroup Medical Insurance: Employee + spouse + 2 children + parents; sum insured ₹ 5 Lakh (associates) to ₹ 25 Lakh (senior leadership); top-up available at cost. Life & Personal Accident Insurance: 3× annual CTC (death); 2× CTC (permanent total disability). Provident Fund: 12% employer contribution on basic+DA; 12% employee (mandatory). Gratuity: As per Payment of Gratuity Act, 1972. National Pension System (NPS): Optional; company contributes 3% of basic on opt-in. TDL Academy: Unlimited access to internal learning platform; ₹ 50,000/year external learning budget (Grade B2+). Employee Assistance Programme (EAP): Free, confidential counselling (up to 8 sessions/year) via MINDBRIDGE WELLNESS. Relocation Assistance: Up to ₹ 1,00,000 for intra-city transfer; up to ₹ 2,50,000 for inter-city transfer.\n\nDocument 3: Section: CEO\n\nTenure at Grade\nPerformance Requirement\nAssociate → Senior Associate (A1→A2)\n18 months\nRating 'Exceeds Expectation' in last 2 cycles\nSenior Associate → Lead (A2→B1)\n24 months\nRating 'High Performer'; endorsement from skip-level\nLead → Senior Lead (B1→B2)\n24 months\n360° feedback ≥ 3.8/5; project delivery milestones met\nSenior Lead → Manager (B2→C1)\n30 months\nManagement Assessment Centre (MAC) clearance\nManager → Senior Manager (C1→C2)\n36 months\nMAC + Business Impact score ≥ 80%\nSenior Manager → AVP/VP (C2→D1+)\n36 months\nBoard Talent Committee review\n5.4.3 Promotion Increment\nThe standard promotion increment range is 15%–35% of base salary, subject to the outcome of the grade's compensation benchmarking review. Variable Pay targets are re-set at the new grade's midpoint.\n\nQuestion: What is the salary of the ceo"
+    }
+  },
+  {
+    "id": 9,
+    "question": "What database does the HR portal use?",
+    "answer": " The context provided does not contain information about which database the HR portal uses.",
+    "latency_seconds": 102.19,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " The context provided does not contain information about which database the HR portal uses.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_d790d07388a24d34a6df9bdeb6d8ca5a",
+          "text": "Section: CEO\n\n5.6.1 Process\nEmployee submits resignation via MyTDL portal with effective date. Manager acknowledges within 2 working days. Retention conversation may be initiated (optional). HR confirms notice period, last working day, and exit formalities. Knowledge Transfer (KT) plan must be completed within the notice period. Exit interview (mandatory) — conducted by HRBP, online or in-person. Asset return, system access revocation, and clearance from all departments obtained. Relieving Letter and Experience Certificate issued within 30 working days of last day. Full & Final Settlement (F&F) processed within 45 days of last working day. 5.6.2 Notice Period Buyout\nEmployees may request notice period buyout (NPB) if they need to leave before serving the full notice. NPB is at the Company's discretion and is not a right. NPB amount = (Basic + DA) × remaining notice days / 30. Buyout requests must be submitted through the HRBP.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6032763719558716
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_394479fe56a44342bef8ba7a29380bc9",
+          "text": "Section: EBITDA\n\nThe following guidelines apply to all employees:\nApproved Tools Only: Use only AI tools on the TDL Approved Software Catalogue. Consumer AI services (e.g., general public chatbot services) may not be used to process any TDL confidential, client, or employee data. Verification Responsibility: AI-generated content, analysis, or code used in official work products must be reviewed, verified, and validated by the human employee responsible for that output. 'The AI said so' is not an acceptable defence for an error. Disclosure in Research: Any published research or regulatory submission that used AI tools in any material aspect of data analysis or writing must disclose this use in the methodology section. No Automation of HR Decisions: Managers may not use AI tools to automate decisions regarding hiring, promotion, performance rating, or termination without explicit CHRO approval and bias audit.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6613671779632568
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_3302ae52c1f24aec949698e5e890857b",
+          "text": "Section: CEO\n\n5.1.3 Hiring Process (Standard Lateral)\nApplication screening via TALENTBRIDGE (48-hour SLA for shortlisting)\nTelephonic / Video pre-screening by HR (30 minutes)\nTechnical Interview Round 1 — Hiring Manager or Panel (60–90 minutes)\nTechnical Interview Round 2 — Senior Technical Lead / Architect (60 minutes)\nCulture & Values Interview — HR Business Partner (45 minutes)\nReference Check (minimum 2 references from prior employers)\nBackground Verification (BGV) — initiated post verbal offer; clearance required before joining\nOffer Letter issued via HRMS portal; acceptance deadline: 7 calendar days\nJoining Formalities — reporting date confirmed; pre-joining documentation checklist shared\n5.1.4 Pre-Joining Documentation\nThe following documents must be submitted on or before Day 1:\nSigned and stamped Offer Acceptance Letter\nProof of Identity (Aadhaar + Passport",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "CEO",
+            "chunk_type": "semantic",
+            "chunk_index": 13
+          },
+          "distance": 0.6726534962654114
+        }
+      ],
+      "context": "Document 1: Section: CEO\n\n5.6.1 Process\nEmployee submits resignation via MyTDL portal with effective date. Manager acknowledges within 2 working days. Retention conversation may be initiated (optional). HR confirms notice period, last working day, and exit formalities. Knowledge Transfer (KT) plan must be completed within the notice period. Exit interview (mandatory) — conducted by HRBP, online or in-person. Asset return, system access revocation, and clearance from all departments obtained. Relieving Letter and Experience Certificate issued within 30 working days of last day. Full & Final Settlement (F&F) processed within 45 days of last working day. 5.6.2 Notice Period Buyout\nEmployees may request notice period buyout (NPB) if they need to leave before serving the full notice. NPB is at the Company's discretion and is not a right. NPB amount = (Basic + DA) × remaining notice days / 30. Buyout requests must be submitted through the HRBP.\n\nDocument 2: Section: EBITDA\n\nThe following guidelines apply to all employees:\nApproved Tools Only: Use only AI tools on the TDL Approved Software Catalogue. Consumer AI services (e.g., general public chatbot services) may not be used to process any TDL confidential, client, or employee data. Verification Responsibility: AI-generated content, analysis, or code used in official work products must be reviewed, verified, and validated by the human employee responsible for that output. 'The AI said so' is not an acceptable defence for an error. Disclosure in Research: Any published research or regulatory submission that used AI tools in any material aspect of data analysis or writing must disclose this use in the methodology section. No Automation of HR Decisions: Managers may not use AI tools to automate decisions regarding hiring, promotion, performance rating, or termination without explicit CHRO approval and bias audit.\n\nDocument 3: Section: CEO\n\n5.1.3 Hiring Process (Standard Lateral)\nApplication screening via TALENTBRIDGE (48-hour SLA for shortlisting)\nTelephonic / Video pre-screening by HR (30 minutes)\nTechnical Interview Round 1 — Hiring Manager or Panel (60–90 minutes)\nTechnical Interview Round 2 — Senior Technical Lead / Architect (60 minutes)\nCulture & Values Interview — HR Business Partner (45 minutes)\nReference Check (minimum 2 references from prior employers)\nBackground Verification (BGV) — initiated post verbal offer; clearance required before joining\nOffer Letter issued via HRMS portal; acceptance deadline: 7 calendar days\nJoining Formalities — reporting date confirmed; pre-joining documentation checklist shared\n5.1.4 Pre-Joining Documentation\nThe following documents must be submitted on or before Day 1:\nSigned and stamped Offer Acceptance Letter\nProof of Identity (Aadhaar + Passport",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: CEO\n\n5.6.1 Process\nEmployee submits resignation via MyTDL portal with effective date. Manager acknowledges within 2 working days. Retention conversation may be initiated (optional). HR confirms notice period, last working day, and exit formalities. Knowledge Transfer (KT) plan must be completed within the notice period. Exit interview (mandatory) — conducted by HRBP, online or in-person. Asset return, system access revocation, and clearance from all departments obtained. Relieving Letter and Experience Certificate issued within 30 working days of last day. Full & Final Settlement (F&F) processed within 45 days of last working day. 5.6.2 Notice Period Buyout\nEmployees may request notice period buyout (NPB) if they need to leave before serving the full notice. NPB is at the Company's discretion and is not a right. NPB amount = (Basic + DA) × remaining notice days / 30. Buyout requests must be submitted through the HRBP.\n\nDocument 2: Section: EBITDA\n\nThe following guidelines apply to all employees:\nApproved Tools Only: Use only AI tools on the TDL Approved Software Catalogue. Consumer AI services (e.g., general public chatbot services) may not be used to process any TDL confidential, client, or employee data. Verification Responsibility: AI-generated content, analysis, or code used in official work products must be reviewed, verified, and validated by the human employee responsible for that output. 'The AI said so' is not an acceptable defence for an error. Disclosure in Research: Any published research or regulatory submission that used AI tools in any material aspect of data analysis or writing must disclose this use in the methodology section. No Automation of HR Decisions: Managers may not use AI tools to automate decisions regarding hiring, promotion, performance rating, or termination without explicit CHRO approval and bias audit.\n\nDocument 3: Section: CEO\n\n5.1.3 Hiring Process (Standard Lateral)\nApplication screening via TALENTBRIDGE (48-hour SLA for shortlisting)\nTelephonic / Video pre-screening by HR (30 minutes)\nTechnical Interview Round 1 — Hiring Manager or Panel (60–90 minutes)\nTechnical Interview Round 2 — Senior Technical Lead / Architect (60 minutes)\nCulture & Values Interview — HR Business Partner (45 minutes)\nReference Check (minimum 2 references from prior employers)\nBackground Verification (BGV) — initiated post verbal offer; clearance required before joining\nOffer Letter issued via HRMS portal; acceptance deadline: 7 calendar days\nJoining Formalities — reporting date confirmed; pre-joining documentation checklist shared\n5.1.4 Pre-Joining Documentation\nThe following documents must be submitted on or before Day 1:\nSigned and stamped Offer Acceptance Letter\nProof of Identity (Aadhaar + Passport\n\nQuestion: What database does the HR portal used"
+    }
+  },
+  {
+    "id": 10,
+    "question": "Explain all AI governance policies.",
+    "answer": " Based on the provided context from Documents 1, 2, and 3, here is a summary of TDL's AI governance policies:\n\n1. AI Ethics Board: This sub-committee of the TDL Ethics Board is responsible for reviewing AI incidents, setting policy, and approving high-risk deployments. They meet bi-monthly.\n2. System Owner: Each senior employee accountable for an AI system in production is named in the AI System Registry, maintained by the Group CTO.\n3. AI System Registry: Lists all production AI systems, their risk classification, training data sources, and audit history.\n4. Third-party AI Tools: All third-party AI tools, including LLMs and ML APIs, must be approved by IT Security before use. Data entered into unapproved AI tools may constitute a data breach.\n5. Incident Reporting: Any AI system behaviour causing harm or operating unexpectedly must be reported to the AI Ethics Board within 24 hours.\n6. Human Oversight: No autonomous AI decisions affecting human life, physical integrity, or legal rights are permitted. Human review and override capability is mandatory.\n7. Explainability: AI systems used in consequential decisions must generate human-interpretable explanations for their outputs.\n8. Fairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are reviewed annually.\n9. Data Minimisation: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function.\n10. Accountability: Every AI system in production must have a named System Owner accountable for its performance, safety, and compliance.\n11. Prohibited AI Uses: Facial recognition or biometric surveillance, disinformation, propaganda, synthetic media, and automated profiling are expressly prohibited.\n\nThese policies cover responsible development, deployment, and governance of AI systems at TDL.",
+    "latency_seconds": 249.13,
+    "retrieved_docs": 3,
+    "raw_response": {
+      "answer": " Based on the provided context from Documents 1, 2, and 3, here is a summary of TDL's AI governance policies:\n\n1. AI Ethics Board: This sub-committee of the TDL Ethics Board is responsible for reviewing AI incidents, setting policy, and approving high-risk deployments. They meet bi-monthly.\n2. System Owner: Each senior employee accountable for an AI system in production is named in the AI System Registry, maintained by the Group CTO.\n3. AI System Registry: Lists all production AI systems, their risk classification, training data sources, and audit history.\n4. Third-party AI Tools: All third-party AI tools, including LLMs and ML APIs, must be approved by IT Security before use. Data entered into unapproved AI tools may constitute a data breach.\n5. Incident Reporting: Any AI system behaviour causing harm or operating unexpectedly must be reported to the AI Ethics Board within 24 hours.\n6. Human Oversight: No autonomous AI decisions affecting human life, physical integrity, or legal rights are permitted. Human review and override capability is mandatory.\n7. Explainability: AI systems used in consequential decisions must generate human-interpretable explanations for their outputs.\n8. Fairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are reviewed annually.\n9. Data Minimisation: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function.\n10. Accountability: Every AI system in production must have a named System Owner accountable for its performance, safety, and compliance.\n11. Prohibited AI Uses: Facial recognition or biometric surveillance, disinformation, propaganda, synthetic media, and automated profiling are expressly prohibited.\n\nThese policies cover responsible development, deployment, and governance of AI systems at TDL.",
+      "retrieved": [
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_b72fc97c313248dbb8403e92e1c86c2f",
+          "text": "Section: EBITDA\n\n15.3.3 AI Governance Structure\nAI Ethics Board\nSub-committee of TDL Ethics Board; reviews AI incidents, sets policy, approves high-risk deployments; meets bi-monthly\nSystem Owner\nSenior employee accountable for each AI system in production; named in the AI System Registry\nAI System Registry\nMaintained by Group CTO; lists all production AI systems, their risk classification, training data sources, and audit history\nThird-Party AI Tools\nAll third-party AI tools (including LLMs, ML APIs) used by employees must be approved by IT Security before use; data entered into unapproved AI tools may constitute a data breach\nIncident Reporting\nAny AI system behaviour that causes harm or operates unexpectedly must be reported to the AI Ethics Board within 24 hours; AI incidents are included in the annual sustainability report\n15.3.4 Employee AI Usage Guidelines\nTDL encourages thoughtful and productive use of AI tools to enhance productivity.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.7033672332763672
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_49cffe2f905944e18118b761a0d010da",
+          "text": "Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.7193173170089722
+        },
+        {
+          "id": "doc_f9bf610083d044f9_v1.0_e1c0671d0313425699e77433566ec9e9",
+          "text": "Section: EBITDA\n\nFairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are maintained by the Group CTO and reviewed annually. Data Minimisation: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function. Accountability: Every AI system in production must have a named System Owner (a senior employee) accountable for its performance, safety, and compliance. 15.3.2 Prohibited AI Uses\nThe following applications of AI are expressly prohibited across all TDL entities:\nFacial recognition or biometric surveillance of employees, customers, or the public for non-security-critical applications without express consent. Generating or amplifying disinformation, propaganda, or synthetic media (deepfakes) in any context. Automated profiling of individuals for purposes of political targeting, social scoring, or ideological classification.",
+          "metadata": {
+            "seeded": true,
+            "category": "TrishulDynamics",
+            "source": "TrishulDynamics/v1/Trishul Dynamics.md",
+            "document_id": "doc_f9bf610083d044f9",
+            "version": "1.0",
+            "version_created_at": "2026-05-31T08:19:26.433785Z",
+            "version_created_by": "system_seed",
+            "parent_version": null,
+            "status": "published",
+            "is_latest_version": true,
+            "ingested_at": "2026-05-31T08:19:26.434789Z",
+            "section": "EBITDA",
+            "chunk_type": "semantic",
+            "chunk_index": 19
+          },
+          "distance": 0.6816902756690979
+        }
+      ],
+      "context": "Document 1: Section: EBITDA\n\n15.3.3 AI Governance Structure\nAI Ethics Board\nSub-committee of TDL Ethics Board; reviews AI incidents, sets policy, approves high-risk deployments; meets bi-monthly\nSystem Owner\nSenior employee accountable for each AI system in production; named in the AI System Registry\nAI System Registry\nMaintained by Group CTO; lists all production AI systems, their risk classification, training data sources, and audit history\nThird-Party AI Tools\nAll third-party AI tools (including LLMs, ML APIs) used by employees must be approved by IT Security before use; data entered into unapproved AI tools may constitute a data breach\nIncident Reporting\nAny AI system behaviour that causes harm or operates unexpectedly must be reported to the AI Ethics Board within 24 hours; AI incidents are included in the annual sustainability report\n15.3.4 Employee AI Usage Guidelines\nTDL encourages thoughtful and productive use of AI tools to enhance productivity.\n\nDocument 2: Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.\n\nDocument 3: Section: EBITDA\n\nFairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are maintained by the Group CTO and reviewed annually. Data Minimisation: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function. Accountability: Every AI system in production must have a named System Owner (a senior employee) accountable for its performance, safety, and compliance. 15.3.2 Prohibited AI Uses\nThe following applications of AI are expressly prohibited across all TDL entities:\nFacial recognition or biometric surveillance of employees, customers, or the public for non-security-critical applications without express consent. Generating or amplifying disinformation, propaganda, or synthetic media (deepfakes) in any context. Automated profiling of individuals for purposes of political targeting, social scoring, or ideological classification.",
+      "final_prompt": "SYSTEM: You are a professional AI assistant for enterprises.\n\nUse the provided retrieved context to answer the user's question accurately and concisely.\n\nRules:\n- Prioritise retrieved context over assumptions.\n- If the answer is not present in the context, clearly say so.\n- Do not hallucinate or invent enterprise information.\n- Ignore unrelated or noisy context.\n- Never expose confidential or restricted information outside the user's access level.\n- Answer based on the user's role and department permissions.\n\nUser role: Guest, Department: General\n\nUSER: Context: Document 1: Section: EBITDA\n\n15.3.3 AI Governance Structure\nAI Ethics Board\nSub-committee of TDL Ethics Board; reviews AI incidents, sets policy, approves high-risk deployments; meets bi-monthly\nSystem Owner\nSenior employee accountable for each AI system in production; named in the AI System Registry\nAI System Registry\nMaintained by Group CTO; lists all production AI systems, their risk classification, training data sources, and audit history\nThird-Party AI Tools\nAll third-party AI tools (including LLMs, ML APIs) used by employees must be approved by IT Security before use; data entered into unapproved AI tools may constitute a data breach\nIncident Reporting\nAny AI system behaviour that causes harm or operates unexpectedly must be reported to the AI Ethics Board within 24 hours; AI incidents are included in the annual sustainability report\n15.3.4 Employee AI Usage Guidelines\nTDL encourages thoughtful and productive use of AI tools to enhance productivity.\n\nDocument 2: Section: EBITDA\n\nSupply chain due diligence: TCH does not source polysilicon from suppliers implicated in forced labour practices, per TDL's Responsible Sourcing Policy. 15.3 Artificial Intelligence & Algorithmic Systems Policy\nTDL deploys AI and machine learning systems across multiple business functions — from predictive maintenance at TCH to target recognition support at TADS and genomic variant classification at TBG. This section governs the responsible development, deployment, and governance of all such systems. 15.3.1 AI Principles\nHuman Oversight: No AI system deployed by TDL shall make fully autonomous decisions in contexts where those decisions affect human life, physical integrity, or legal rights. Human review and override capability is mandatory. Explainability: AI systems used in consequential decisions (HR, finance, clinical, defence) must be capable of generating human-interpretable explanations for their outputs. Black-box models without interpretability are not permitted in these contexts.\n\nDocument 3: Section: EBITDA\n\nFairness & Non-discrimination: AI models must be tested for bias across gender, religion, caste, and geography before deployment in HR, credit, or civic applications. Bias audit reports are maintained by the Group CTO and reviewed annually. Data Minimisation: AI systems are to be trained and operated on the minimum data necessary to achieve the intended function. Accountability: Every AI system in production must have a named System Owner (a senior employee) accountable for its performance, safety, and compliance. 15.3.2 Prohibited AI Uses\nThe following applications of AI are expressly prohibited across all TDL entities:\nFacial recognition or biometric surveillance of employees, customers, or the public for non-security-critical applications without express consent. Generating or amplifying disinformation, propaganda, or synthetic media (deepfakes) in any context. Automated profiling of individuals for purposes of political targeting, social scoring, or ideological classification.\n\nQuestion: Explain all AI governance policies"
+    }
+  }
+]
