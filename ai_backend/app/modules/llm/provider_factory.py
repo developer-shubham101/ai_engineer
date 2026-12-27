@@ -100,6 +100,26 @@ class HuggingFaceProviderPlugin(ProviderPlugin):
         return bool(os.getenv("HUGGINGFACE_API_TOKEN"))
 
 
+class OpenRouterProviderPlugin(ProviderPlugin):
+    """OpenRouter provider plugin (OpenAI-compatible API)."""
+
+    @property
+    def name(self) -> str:
+        return "openrouter"
+
+    @property
+    def requires_api_key(self) -> bool:
+        return True
+
+    async def create_provider(self, config: Optional[Dict[str, Any]] = None):
+        from app.modules.llm.providers.openrouter import OpenRouterLLMProvider
+        return OpenRouterLLMProvider(model_name=(config or {}).get("model_name"))
+
+    def is_available(self) -> bool:
+        import os
+        return bool(os.getenv("OPENROUTER_API_KEY"))
+
+
 class ProviderRegistry:
     """Registry for provider plugins."""
     
@@ -113,8 +133,9 @@ class ProviderRegistry:
             GoogleProviderPlugin(),
             OpenAIProviderPlugin(),
             HuggingFaceProviderPlugin(),
+            OpenRouterProviderPlugin(),
         ]
-        
+
         # Register LlamaServer plugin
         try:
             from .llamaserver_plugin import LlamaServerProviderPlugin
