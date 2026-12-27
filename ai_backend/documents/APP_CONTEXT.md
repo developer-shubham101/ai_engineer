@@ -3004,6 +3004,11 @@ test_module/
 ├── test_session_manager.py  # Session management tests
 ├── test_vector_store.py     # Vector store tests
 ├── test_rag_orchestrator.py # RAG orchestrator tests
+├── test_agent_tools.py      # Agent runner & tool registry tests
+│                            #   Module: app/modules/agents/agent_runner.py
+│                            #   Covers: REGISTRY completeness, call_tool dispatch,
+│                            #           build_system_prompt, run_agent async flow
+│                            #   Requires: pytest-asyncio
 ├── test_runner.py           # Standalone test runner
 ├── conftest.py             # Pytest configuration
 ├── requirements.txt        # Test dependencies

@@ -7,6 +7,9 @@ import sys
 import importlib
 from pathlib import Path
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
+
 def check_requirements():
     """Check if all required packages are installed."""
     required_packages = [
@@ -38,7 +41,7 @@ def check_requirements():
 
 def check_directories():
     """Check if required directories exist."""
-    base_dir = Path(__file__).parent
+    base_dir = PROJECT_ROOT
     required_dirs = [
         "database",
         "chroma_storage", 

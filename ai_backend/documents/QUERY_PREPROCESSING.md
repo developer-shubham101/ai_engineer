@@ -330,14 +330,14 @@ Deduplication: Automatic in hybrid search
 
 ## Testing
 
-**Test Script**: `test_query_preprocessing.py`
+**Test Script**: `scripts/test_query_preprocessing.py`
 
 ```bash
 # Install dependency
 pip install pyspellchecker
 
 # Run tests
-python test_query_preprocessing.py
+python scripts/test_query_preprocessing.py
 ```
 
 **Expected Output**:

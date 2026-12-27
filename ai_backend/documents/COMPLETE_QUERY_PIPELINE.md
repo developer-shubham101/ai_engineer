@@ -343,7 +343,7 @@ self.query_patterns = {
 pip install pyspellchecker rank-bm25
 
 # Run test
-python test_complete_pipeline.py
+python scripts/test_complete_pipeline.py
 ```
 
 ### Expected Output

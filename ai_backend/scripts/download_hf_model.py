@@ -488,7 +488,7 @@ def show_installation_commands():
     print("pip install librosa soundfile")
     
     print("\n[ALL] All at once:")
-    print("pip install -r requirements_multimodal.txt")
+    print("pip install -r requirements/requirements_multimodal.txt")
     
     print("\n[NOTE] Some models auto-download on first use (Whisper, PaddleOCR)")
 

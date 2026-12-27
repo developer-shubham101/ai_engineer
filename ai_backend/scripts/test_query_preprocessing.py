@@ -1,6 +1,10 @@
 """Test query preprocessing with spell correction and normalization."""
 import asyncio
 import logging
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)

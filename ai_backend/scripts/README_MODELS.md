@@ -120,7 +120,7 @@ python download_hf_model.py --all --type multimodal
 ### Python Packages
 ```bash
 # Install all multimodal dependencies
-pip install -r requirements_multimodal.txt
+pip install -r requirements/requirements_multimodal.txt
 
 # Or install individually:
 pip install vosk openai-whisper pyttsx3 pytesseract Pillow paddlepaddle paddleocr librosa soundfile
@@ -164,7 +164,7 @@ ai_backend/
 │       ├── audio_*.wav
 │       ├── image_*.jpg
 │       └── ...
-└── requirements_multimodal.txt              # Dependencies
+└── ../requirements/requirements_multimodal.txt  # Dependencies
 ```
 
 ## 🔧 Troubleshooting
